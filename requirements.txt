@@ -1,0 +1,10 @@
+fastapi==0.124.4
+sentence-transformers==5.2.0
+transformers==4.57.1
+torch==2.4.1
+pandas==2.3.3
+numpy==1.26.4
+scikit-learn==1.7.2
+matplotlib==3.10.7
+seaborn==0.13.2
+tqdm==4.67.1
