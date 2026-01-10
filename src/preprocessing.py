@@ -1,8 +1,11 @@
-import pandas as pandas
-from src.config import RAW_CSV_PATH, PREPROCESSED_CSV_PATH
+import pandas as pd
+try:
+    from src.config import PREPROCESSED_CSV_PATH, RAW_CSV_PATH
+except ImportError:
+    from config import PREPROCESSED_CSV_PATH, RAW_CSV_PATH
 
 def preprocess_data(csv_file_path):
-	data = pandas.read_csv(csv_file_path)
+	data = pd.read_csv(csv_file_path)
 	new_columns = []
 	for column in data.columns:
 		column = column.strip()
@@ -19,6 +22,7 @@ def preprocess_data(csv_file_path):
 
 	for column in object_columns:
 		data[column] = data[column].str.strip()
+		data[column] = data[column].str.lower()
 		data[column] = data[column].fillna('na')
 
 	for column in data.columns:
@@ -27,21 +31,26 @@ def preprocess_data(csv_file_path):
 			data[column] = data[column].str.replace('MYR', '')
 			data[column] = data[column].str.replace(',', '')
 			data[column] = data[column].str.replace(' ', '')
-			data[column] = pandas.to_numeric(data[column], errors='coerce')
+			data[column] = pd.to_numeric(data[column], errors='coerce')
 			data[column] = data[column].fillna(0)
 
 	if 'expiry_age_(in_month)' in data.columns:
-		data['expiry_age_(in_month)'] = pandas.to_numeric(data['expiry_age_(in_month)'], errors='coerce')
+		data['expiry_age_(in_month)'] = pd.to_numeric(data['expiry_age_(in_month)'], errors='coerce')
 		data['expiry_age_(in_month)'] = data['expiry_age_(in_month)'].fillna(0)
 		data['expiry_age_(in_month)'] = data['expiry_age_(in_month)'].astype(int)
 
 	if 'current_stock_level' in data.columns:
-		data['current_stock_level'] = pandas.to_numeric(data['current_stock_level'], errors='coerce')
+		data['current_stock_level'] = pd.to_numeric(data['current_stock_level'], errors='coerce')
 		data['current_stock_level'] = data['current_stock_level'].fillna(0)
 		data['current_stock_level'] = data['current_stock_level'].astype(int)
 	return data
 
+
+print("Info before preprocessing:")
+df_before = pd.read_csv(RAW_CSV_PATH)
+print(df_before.info())
 df = preprocess_data(RAW_CSV_PATH)
 df.to_csv(PREPROCESSED_CSV_PATH, index=False)
-print(df.head())
+print("="*40)
+print("Info after preprocessing:")
 print(df.info())
