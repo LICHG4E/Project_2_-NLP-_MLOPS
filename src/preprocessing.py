@@ -1,20 +1,47 @@
-
-import pandas as pd
+import pandas as pandas
 import os
 
-def load_and_preprocess(csv_path):
-	df = pd.read_csv(csv_path)
+def preprocess_data(csv_file_path):
+	data = pandas.read_csv(csv_file_path)
+	new_columns = []
+	for column in data.columns:
+		column = column.strip()
+		column = column.replace(' ', '_')
+		column = column.replace('/', '_')
+		column = column.replace('-', '_')
+		column = column.lower()
+		new_columns.append(column)
 
-	df.columns = [col.strip().replace(' ', '_').replace('/', '_').replace('-', '_') for col in df.columns]
+	data.columns = new_columns
+	data = data.drop_duplicates()
 
-	df = df.drop_duplicates()
+	object_columns = data.select_dtypes(include='object').columns
 
-	for col in df.select_dtypes(include='object').columns:
-		df[col] = df[col].str.strip()
-	return df
+	for column in object_columns:
+		data[column] = data[column].str.strip()
+		data[column] = data[column].fillna('na')
 
-df = load_and_preprocess(os.path.join('data', 'KL HKL - Spare Part Inventories.csv'))
+	for column in data.columns:
+		if 'price' in column:
+			data[column] = data[column].astype(str)
+			data[column] = data[column].str.replace('MYR', '')
+			data[column] = data[column].str.replace(',', '')
+			data[column] = data[column].str.replace(' ', '')
+			data[column] = pandas.to_numeric(data[column], errors='coerce')
+			data[column] = data[column].fillna(0)
 
-print("Preprocessed DataFrame:")
+	if 'expiry_age_(in_month)' in data.columns:
+		data['expiry_age_(in_month)'] = pandas.to_numeric(data['expiry_age_(in_month)'], errors='coerce')
+		data['expiry_age_(in_month)'] = data['expiry_age_(in_month)'].fillna(0)
+		data['expiry_age_(in_month)'] = data['expiry_age_(in_month)'].astype(int)
+
+	if 'current_stock_level' in data.columns:
+		data['current_stock_level'] = pandas.to_numeric(data['current_stock_level'], errors='coerce')
+		data['current_stock_level'] = data['current_stock_level'].fillna(0)
+		data['current_stock_level'] = data['current_stock_level'].astype(int)
+	return data
+
+csv_path = os.path.join('data', 'KL HKL - Spare Part Inventories.csv')
+df = preprocess_data(csv_path)
 print(df.head())
 print(df.info())
