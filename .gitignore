@@ -1,1 +1,5 @@
 Project 2_ NLP & Semantic Matching.pdf
+
+*.json
+*.bin
+*.pyc
