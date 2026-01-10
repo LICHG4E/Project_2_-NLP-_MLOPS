@@ -1,539 +1,539 @@
 item_code,item_description,part_no.,part_description,model,unit_of_measurement,spare_part_type,location,specify,part_category,is_expiry_date_required,min_nos,max_nos,minimum_price_per_nos_(rm),maximum_price_per_nos_(rm),brand,status,expiry_age_(in_month),current_stock_level
-BP0018,Motors/ Micromotors/ Carbon brushes,01-0802-0503-085,Flow motor,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,3,500.0,800.0,Common,Active,0,0
-BP0025,Sensors/ Detectors,01-0101-0101-044,O2 Sensor OOM202,na,Unit,One Off,Centralized,na,Biomedical,Yes,1,5,280.0,380.0,Common,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0802-0504-011,Door 22MM Bubble C.Holder 4008SV10,Fresenius 4008S NG,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,3,800.0,826.8,Fresenius,Active,0,3
-BP0001,Batteries/ UPS,01-0503-0104-001,Battery Pack Fot Tec 7731K,na,Unit,Just In Time,Centralized,na,Biomedical,Yes,0,10,650.0,1400.0,Nihon Kohden,Active,0,2
-BP0025,Sensors/ Detectors,01-1603-1405-001,DATEX OHMEDA Spo2 FINGER SENSOR Trusignal (TS-F-D),Trusat,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,20,385.0,393.0,na,Active,0,10
-BP0025,Sensors/ Detectors,01-0101-0600-002,FLOW TRANDUCER GE,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,5,10,450.0,790.0,Ge,Active,0,1
-BP0003,Bulbs/ Lamps,01-1902-0301-002,Bulb 12v 30w,Bc 900,Unit,One Off,Company Site Office,na,Biomedical,Yes,1,16,127.0,130.0,Haag-Streit,Active,0,24
-BP0001,Batteries/ UPS,01-2300-0201-001,Battery AA (Alkaline),Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,200,800,1.85,2.24,Energizer,Active,0,595
-BP0011,Equipment Specific Parts,01-0322-0101-015,Label Remover,Common,Unit,One Off,Company Site Office,na,Biomedical,No,12,24,25.0,60.0,Common,Active,0,0
-BP0003,Bulbs/ Lamps,01-2406-0401-001,Bulb 12v 100w (64623 HLX),Hlx64625,Unit,One Off,Company Site Office,na,Biomedical,Yes,5,10,85.0,550.0,Osram,Active,3,10
-BP0027,Switchs/ Knobs/Buttons,01-2406-0101-002,Read Switch,Kcd-10m-7,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,5,10,80.0,85.0,TOSHIBA,Active,0,0
-BP0011,Equipment Specific Parts,01-0322-0101-006,STP Foam Cleaner,Common,Unit,One Off,Company Site Office,na,Biomedical,Yes,12,24,27.5,75.0,Common,Active,0,17
-BP0011,Equipment Specific Parts,01-0322-0200-001,Ambersil - Label Remover,na,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,12,24,42.0,250.0,na,Active,0,13
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-2305-0102-001,Swive Air Hose,505,Unit,One Off,Company Site Office,na,Biomedical,Yes,0,1,600.0,650.0,na,Active,0,0
-BP0018,Motors/ Micromotors/ Carbon brushes,01-0802-0502-007,Fresenius 4008S Motor Assy Degassing Complete,na,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,1,5,10.0,1000.0,Fresenius,Active,0,1
-BP0003,Bulbs/ Lamps,01-2602-0200-018,PROJECTION LAMP 24V 250W OSRAM,Common,Unit,One Off,Company Site Office,na,Biomedical,Yes,5,15,9.5,10.0,Common,Active,0,18
-BP0003,Bulbs/ Lamps,01-1301-0601-001,Bulb 12V 50W,M650,Unit,One Off,Company Site Office,na,Biomedical,Yes,5,10,185.0,190.0,Leica,Active,0,0
-BP0027,Switchs/ Knobs/Buttons,01-0802-0502-021,Fresenius 4008S Float Switch Complete,na,Unit,One Off,Company Site Office,na,Biomedical,Yes,1,3,172.04,190.0,Fresenius,Active,0,0
-BP0026,Solenoids/ Valves/ Gauges,01-0802-0503-035,Fresenius 4008S Reliief valve completed,na,Unit,One Off,Company Site Office,na,Biomedical,Yes,1,5,179.0,197.0,Fresenius,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-1710-003,SPO2 REUSABLE SENSOR PEDIATRIC LNCS DCIP,Radical 7,Unit,One Off,Company Site Office,na,Biomedical,Yes,2,5,700.0,750.0,MASIMO,Active,0,4
-BP0021,Power Cords/ Adaptors (or any part of it),01-0322-0101-005,COMMON ITEM POWER CORD 3 MTR,Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,50,19.5,37.0,Common,Active,0,21
-BP0011,Equipment Specific Parts,01-1700-0000-001,EQUIPMENT SPECIFIC PARTS (IN HOUSE),Trinias C12/F12,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,10001.0,100000.0,Shimadzu,Active,0,5
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-1909-0205-002,Male & Female Connector,Dekamet MK3,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,10,50,2.0,2.5,Accoson,Active,0,46
-BP0006,Cuffs,01-0203-0102-010,X-Large Cuff Adult 1 TB,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,10,50,10.0,13.0,Critikon/Velcro,Active,0,23
-BP0012,Filters,01-0802-0203-001,Diacap Ultra DF - Online Filter,7102001,Unit,One Off,Company Site Office,na,Biomedical,Yes,10,20,300.0,370.0,B.Braun,Active,0,10
-BP0003,Bulbs/ Lamps,01-1201-0103-005,Lamp for Laryngoscope,Welch Allyn,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,3,10,26.0,60.0,Welch Allyn,Active,0,5
-BP0001,Batteries/ UPS,01-1909-0102-005,Rechargeable Battery 12V 700Mah,5200,Unit,Just In Time,Centralized,na,Biomedical,Yes,5,20,150.0,200.0,Top,Active,0,11
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0102-012,NIHON KOHDEN CHEST ELECTROLUDE ADULT COMPLEX,6851k,Unit,One Off,Company Site Office,na,Biomedical,Yes,0,100,60.0,92.0,Nihon Kohden,Active,0,16
-BP0003,Bulbs/ Lamps,01-1902-0601-001,BULB 6V 20W,Sl-D Series,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,10,165.0,241.5,Topcon,Active,0,1
-BP0003,Bulbs/ Lamps,01-1502-0101-008,Bulb WELCH ALLYN 03100,Welch Allyn,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,30,35.0,55.2,Welch Allyn,Active,0,2
-BP0003,Bulbs/ Lamps,01-1503-0301-001,3.5v Streak Lamp 08200,71670,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,15,35.0,69.0,Welch Allyn,Active,0,9
-BP0001,Batteries/ UPS,01-2206-0101-001,BATTERY SERVO-I MARQUET,Servo-i,Unit,Just In Time,Centralized,na,Biomedical,Yes,0,20,1200.0,1610.0,na,Active,0,1
-BP0001,Batteries/ UPS,01-1604-2602-001,BATTERY LITHIUM ION,na,Unit,Just In Time,Centralized,na,Biomedical,Yes,0,1,650.0,1035.0,PHILIPS,Active,0,4
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2607-001,Transpac IV Cable HP PHILIPS,GE,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,1,100,250.0,500.0,Philips,Active,0,4
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2603-001,SPO2 Adult Finger Clip Sensor M1196A,SureSigns VSi,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,2,5,300.0,700.0,Philips,Active,0,0
-BP0001,Batteries/ UPS,01-1909-0902-001,Battery 6v 2200 mah,Injectomat Agilia,Unit,One Off,Company Site Office,na,Biomedical,Yes,1,30,140.0,500.0,Fresenius,Active,0,0
-BP0003,Bulbs/ Lamps,01-1203-0201-001,300 Watts Xenon Lamp,na,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,2,5,1330.0,1667.5,Olympus,Active,0,0
-BP0006,Cuffs,01-1601-1301-007,CUFF S/H ADULT (PHILIPS),V24 (Pm),Unit,One Off,Company Site Office,na,Biomedical,Yes,0,20,90.0,300.0,AGILENT,Active,0,13
-BP0025,Sensors/ Detectors,01-2202-1402-001,Oxygen Sensor,Servo-i,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,9,700.0,1380.0,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0502-0106-001,POWER CORD 5 METER 3 PIN,na,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,0,30,27.5,50.0,Erbe,Active,0,1
-BP0011,Equipment Specific Parts,01-0909-0200-002,Power Board,Or-1500h,Unit,One Off,Company Site Office,na,Biomedical,Yes,5,10,720.0,1000.0,na,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2604-002,Cable 5 leadset grabber M1971A,SureSigns VM4,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,5,10,480.0,715.0,Philips,Active,0,1
-BP0011,Equipment Specific Parts,01-1700-0000-002,MAINTAINANCE SPARE PART (IN HOUSE),na,Unit,One Off,Company Site Office,na,Biomedical,Yes,1,50,7.0,22000.0,na,Active,0,3
-BP0006,Cuffs,01-0203-0301-016,Cuff Connector Female,Bp8800,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,5,30,3.0,7.0,COLIN,Active,0,3
-BP0012,Filters,01-1805-0101-003,Cotton Filter-20 Inch,na,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,5,10,15.0,32.2,Waterman,Active,0,20
-BP0004,Cables/ Lead Wires (or any part of it),01-0203-0902-002,"MINDRAY SPO2 Extension Cable, Sensor 2.4m (0010-20-42594)",Pm 600,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,10,110.0,120.0,Mindray,Active,0,23
-BP0025,Sensors/ Detectors,01-2202-0302-001,SIEMENS SERVO 9000 OXYGEN SENSOR OOM202,Sv300,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,15,159.85,218.5,Siemens,Active,0,0
-BP0010,Electronic Components,01-0322-0101-017,PETTY CASH,Common,Unit,One Off,Company Site Office,na,Biomedical,Yes,1,36,1.0,500.0,Common,Active,0,57
-BP0006,Cuffs,01-0203-0301-017,Cuff Connector Male,Bp8800,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,5,30,3.0,6.0,COLIN,Active,0,11
-BP0001,Batteries/ UPS,01-1909-0101-001,Rechargeable Battery,Top 5100,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,2,3,140.0,168.0,Top,Active,0,0
-BP0026,Solenoids/ Valves/ Gauges,01-2202-0201-002,Vent. Exhalation Valve Assy,8400,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,1,3,854.0,1708.0,BIRD,Active,0,0
-BP0026,Solenoids/ Valves/ Gauges,01-0802-0503-206,VALVE SPRING SET BIC-4008/S V10,Fresenius 4008 NG,Unit,One Off,Company Site Office,na,Biomedical,No,5,15,100.0,300.0,Fresenius,Active,0,8
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0903-0202-016,"Battery Cover Assembly ,TOP 3300",Top 3300,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,3,6,257.15,334.1,TOP,Active,0,4
-BP0025,Sensors/ Detectors,01-2202-0000-001,Oxygen Sensor,7200,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,3,1200.0,1380.0,na,Active,0,0
-BP0025,Sensors/ Detectors,01-0903-0202-001,Drop Sensor TOP 3300 (89T) T6330522,Top 3300,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,2,5,718.0,825.7,Top,Active,0,0
-BP0011,Equipment Specific Parts,01-0803-0105-003,900MR858 Electrical Adaptor,Mr850,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,3,10,298.8,343.62,Fisher & Paykel,Active,0,2
-BP0026,Solenoids/ Valves/ Gauges,01-0802-0503-010,Solenoid Valve (Chamber),na,Unit,One Off,Company Site Office,na,Biomedical,Yes,1,2,370.0,425.5,Fresenius,Active,0,8
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2601-002,ECG 3 LEAD TRUNK CABLE,IntelliVue MP40,Unit,One Off,Company Site Office,na,Biomedical,Yes,5,10,300.0,500.0,Philips,Active,0,10
-BP0025,Sensors/ Detectors,01-2202-1103-004,ANASTHESIA,Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,5,10,200.0,275.0,Common,Active,0,13
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2604-001,Cable 5 lead ECG trunk M1668A,SureSigns VM4,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,5,10,500.0,650.0,Philips,Active,0,1
-BP0025,Sensors/ Detectors,01-0101-0101-045,Oxygen Sensor (OOM102-1),Elite 615,Unit,Just In Time,Company Site Office,na,Biomedical,Yes,3,10,300.0,320.0,ULCO,Active,6,0
-BP0001,Batteries/ UPS,01-0203-0909-001,"Rechargeable Battery 11.1V, Mindray iMEC8",Mindray iMEC8,Unit,One Off,Company Site Office,na,Biomedical,No,2,5,400.0,450.0,Mindray,Active,0,2
-BP0012,Filters,01-0802-0503-001,Diasafe Plus Filter,4008s,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,60,200.0,242.5,Fresenius,Active,0,0
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-0802-0503-014,Fresenius 4008S PPM Kit Yearly,4008s,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,35,500.0,530.0,FRESENIUS,Active,0,0
-BP0003,Bulbs/ Lamps,01-1505-0302-001,"Bulb 24 V 150 W, OSRAM",Osram,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,6,20,6.7,7.6,Osram,Active,0,0
-BP0006,Cuffs,01-2002-1001-003,Cuff Cylindrical 34 Ats,Common,Unit,One Off,Company Site Office,na,Biomedical,No,1,2,400.0,460.0,Common,Active,0,0
-BP0025,Sensors/ Detectors,01-2203-0601-002,SIPAP MACHINE OXYGEN SENSOR FABIAN OOM204,Fabian,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,12,450.0,480.0,Acutronic,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0501-002,SCHILLER 10 LEAD ECG CABLE BANANA TYPE,Cardiovit AT-1,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,30,120.0,150.0,SCHILLER,Active,0,0
-BP0003,Bulbs/ Lamps,01-2404-0101-003,Bulb 12V 100W (64627),Polydoros,Unit,One Off,Company Site Office,na,Biomedical,No,3,10,10.0,11.5,Siemens,Active,0,9
-BP0011,Equipment Specific Parts,01-1619-0200-004,MMS Module,IntelliVue MP70,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,2,2700.0,2800.0,na,Active,0,3
-BP0001,Batteries/ UPS,01-0903-0103-005,BATTERY B. BRAUN INFUSOMAT,Infusomat,Unit,One Off,Company Site Office,na,Biomedical,No,3,5,200.0,220.0,B.Braun,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0102-002,Spo2 Sensor Adult Original DS100A,N-190,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,8,20,400.0,430.0,Nellcor,Active,0,6
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-0503-1103-001,MODULE MONTARA AM-12,Eli 280,Unit,Just In Time,Company Site Office,na,Biomedical,No,2,5,2000.0,2300.0,na,Active,0,0
-BP0028,Transducers/ Probes,01-0303-0102-001,Ultrasound Tranducer,M1353a,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,1300.0,1400.0,Hewlett Packard,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-1204-006,ECG TRUNK CABLE PROPAQ LT 3 LEAD,Propaq LT,Unit,One Off,Company Site Office,na,Biomedical,No,3,5,100.0,125.0,Welch Allyn,Active,0,4
-BP0004,Cables/ Lead Wires (or any part of it),01-0102-0104-028,EXTENSION CABLE TRUSIGNAL GE WITH CONNECTOR,Aestiva 5/7100,Unit,One Off,Company Site Office,na,Biomedical,No,2,10,100.0,125.0,Datex Ohmeda,Active,0,3
-BP0026,Solenoids/ Valves/ Gauges,01-2202-0801-006,RELEASE VALVE DIAPHRAGM,Ref-Vent 100-V,Unit,One Off,Company Site Office,na,Biomedical,No,3,15,37.0,40.0,ULCO,Active,0,15
-BP0025,Sensors/ Detectors,01-2203-0601-003,Oxygen Cell OOM102,Fabian,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,5,10,260.0,280.0,Acutronic,Active,0,0
-BP0003,Bulbs/ Lamps,01-1502-0206-002,LED BULB OPHTHALMOSCOPE,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,2,5,600.0,620.0,Keeler,Active,0,4
-BP0019,O-Rings/ Belts/ Seals/ Gaskets/ Washers,01-0207-0101-005,YELLOW BELT,Lactina Electric Plus,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,190.0,195.0,na,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0103-011,PHILIPS 5 LEAD TRUNK CABLE ECG M1530A,78353a,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,5,15,125.0,140.0,Hewlett Packard,Active,0,4
-BP0025,Sensors/ Detectors,01-1601-1301-002,Spo2 finger sensor M1191BL,V24,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,30,10.0,400.0,AGILENT,Active,0,0
-BP0003,Bulbs/ Lamps,01-1201-0201-001,Bulb Laryngoscope Adult Penlon 55091,Penlon,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,25,20.0,23.0,Penlon,Active,0,17
-BP0011,Equipment Specific Parts,01-0909-0200-001,KEYPAD ORALIX,Common,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,10,200.0,250.0,Common,Active,0,1
-BP0028,Transducers/ Probes,01-0303-0201-001,2Mhz Tranducer (Blue),Sonicaid,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,2000.0,2300.0,Oxford Instrument,Active,0,1
-BP0011,Equipment Specific Parts,01-2202-0404-001,Water Trap,na,Unit,One Off,Company Site Office,na,Biomedical,No,0,10,10.0,115.0,Draeger,Active,0,10
-BP0002,Blankets/ Mattresses,01-1803-0101-001,HUNTLEGLY RIPPLE MATTRESS,Alphabed,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,500.0,650.0,HUNTLEIGH,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-1710-012,SPO2 FINGER SENSOR NIHON KOHDEN,Pvm-2701,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,10,10.0,280.0,Nihon Kohden,Active,0,7
-BP0003,Bulbs/ Lamps,01-1301-0702-002,BULB OSRAM XBOR 300W/60C,na,Unit,One Off,Company Site Office,na,Biomedical,No,1,2,10.0,2950.0,Karl Storz,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-1102-002,ECG USB Cable,Eli 230,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,5,10.0,1200.0,MORTARA,Active,0,2
-BP0011,Equipment Specific Parts,01-1502-0207-001,LED BULB 3.5V Opthalmoscope,Keeler Professional,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,10,150.0,170.0,Keeler,Active,0,1
-BP0025,Sensors/ Detectors,01-1603-2701-001,"Spo2 Finger Sensor Adult, Trusat",Trusat,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,5,10.0,150.0,Ge,Active,0,1
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-1803-1800-004,MATRESS SIDE 9MM CONNECTER,Alpha Active 3,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,25,10.0,95.0,na,Active,0,3
-BP0013,Heater Elements,01-2305-0101-003,"Heater 230-240Vac, 50/60Hz",750,Unit,One Off,Company Site Office,na,Biomedical,No,0,15,10.0,600.0,na,Active,0,0
-BP0001,Batteries/ UPS,01-2003-0101-002,BATTERY CR-1/3N,na,Unit,One Off,Company Site Office,na,Biomedical,No,0,20,10.0,25.0,na,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-1809-001,SPO2 Extension Cable PN:0010-20-42710 or 562A,Mindray iMEC8,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,15,10.0,120.0,na,Active,0,0
-BP0028,Transducers/ Probes,01-0303-0201-002,CARDIOTOCOGRAPH Toco Ultrasound Tranducer (Pink),Common,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,10.0,2800.0,Common,Active,0,3
-BP0025,Sensors/ Detectors,01-2202-1701-001,OXYGEN SENSOR,E360,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,10.0,598.0,NEWPORT,Active,0,12
-BP0011,Equipment Specific Parts,01-2202-1402-003,EXPIRATORY CASSETE,Servo-i,Unit,Just In Time,Company Site Office,na,Biomedical,No,2,5,10.0,6000.0,na,Active,0,0
-BP0003,Bulbs/ Lamps,01-1505-0404-001,SOCKET BULB BLUE 130 MAQUET OT LIGHT,na,Unit,One Off,Company Site Office,na,Biomedical,No,0,10,10.0,420.0,na,Active,0,7
-BP0025,Sensors/ Detectors,01-0102-0102-003,DATEX OHMEDA (AESTIVA 5) 02 CELL 6050-0004-110,Aestiva 3000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,15,250.0,390.0,na,Active,6,3
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0102-021,NIHON KOHDEN Fast Clip Ecg Electrode,6851k,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,10.0,65.0,Nihon Kohden,Active,0,6
-BP0003,Bulbs/ Lamps,01-1505-0102-001,BULB MAQUET BLUE 22.8V 90W,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,10,50,10.0,225.0,Hanaulux,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-2601-001,SPO finger sensor mindray adult 512F,na,Unit,Just In Time,Others,Vendor By Purchase Order,Biomedical,No,5,15,10.0,250.0,Mindray,Active,0,0
-BP0011,Equipment Specific Parts,01-0909-0200-003,"Drop sensor,BRAND:ORALIX, MODEL:OR-1500H",Or-1500h,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,10,100.0,360.0,na,Active,0,8
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-1706-001,EXTENSION CABLE RC-12,Rainbow Radocare,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,125.0,450.0,Masimo,Active,0,0
-BP0022,Power Supply Unit (PCB or Module)/ Transfomer,01-2406-0201-032,CHARGERMODULE ASSY,Amx-4,Unit,One Off,Company Site Office,na,Biomedical,No,1,2,9432.0,10000.0,GE,Active,0,0
-BP0007,Diaphragms/ Pumps,01-0802-0502-004,Ultrafiltration Pump,4008b,Unit,One Off,Company Site Office,na,Biomedical,No,0,2,2180.25,2500.0,Fresenius,Active,0,0
-BP0006,Cuffs,01-2002-0101-003,Cuff Cylindrical 34 Ats,Ats 1500/2000,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,460.0,500.0,Zimmer,Active,0,0
-BP0006,Cuffs,01-2002-0101-002,Cuff Cylindrical 24 Ats,Ats 1500/2000,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,460.0,600.0,Zimmer,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-1705-001,6 lead wire for telemetri transmitter for ge apex PRO part no:421930-001,Apex Pro,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,20,125.0,200.0,Ge,Active,0,3
-BP0025,Sensors/ Detectors,01-0803-0105-007,Temperature Probe 900MR860,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,789.0,850.0,Fisher & Paykel,Active,0,4
-BP0001,Batteries/ UPS,01-0903-0303-005,Rechargeable Battery (TE-112),Te-112,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,130.0,200.0,Terumo,Active,0,4
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-1708-002,Extension Cable PC-8,Radical,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,10,730.0,800.0,Masimo,Active,0,5
-BP0001,Batteries/ UPS,01-0401-1003-001,Battery LI-ion 14.8V 6.6Ah 98Wh (for Heartstart XL+),HeartStart XL+,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,2,1850.0,2000.0,PHILIPS,Active,0,0
-BP0012,Filters,01-1805-0101-004,Black Carbon Filter,Waterman 11,Unit,One Off,Company Site Office,na,Biomedical,No,0,10,8.0,9.6,Waterman,Active,0,1
-BP0012,Filters,01-1805-0101-002,Cotton Filter-10 Inch,Waterman 11,Unit,One Off,Company Site Office,na,Biomedical,No,0,10,5.0,10.0,Waterman,Active,0,9
-BP0011,Equipment Specific Parts,01-0903-0207-002,PLUNGER CLAMP ASSY,Top 5500,Unit,One Off,Company Site Office,na,Biomedical,No,0,20,140.0,200.0,TOP,Active,0,2
-BP0025,Sensors/ Detectors,01-1603-2601-002,Extension finger sensor Mindray PM-60 DB9,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,5,203.0,215.0,Mindray,Active,0,2
-BP0001,Batteries/ UPS,01-0203-0903-001,BATTERY MINDRAY DUO,Vs-800,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,15,500.0,800.0,Mindray,Active,0,0
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0803-0107-001,Hose heater wire 900mr751,Mr 850aeu,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,320.0,368.0,Fisher & Paykel,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-0401-0201-012,3 Lead Wire,Cardiolife TEC-7100K,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,10,125.0,500.0,Nihon Kohden,Active,0,5
-BP0001,Batteries/ UPS,01-0903-0504-001,Battery Smart Pack,Asena GS,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,425.0,700.0,ALARIS,Active,0,15
-BP0020,Paddles/ Wheels/ Castors/Brakes,01-0401-0206-001,External Paddle for TEC-7621K,Cardiolife TEC-7621K,Unit,One Off,Company Site Office,na,Biomedical,No,0,10,1166.0,3000.0,Nihon Kohden,Active,0,3
-BP0025,Sensors/ Detectors,01-0903-0303-001,DROP SENSOR TERUMO TE-112,Te-112,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,3,10,1468.0,1500.0,Terumo,Active,0,4
-BP0020,Paddles/ Wheels/ Castors/Brakes,01-0802-0503-096,CASTOR,4008s,Unit,One Off,Company Site Office,na,Biomedical,No,0,60,118.0,500.0,Fresenius,Active,0,0
-BP0001,Batteries/ UPS,01-1909-0304-001,Sypu Battery 12V 700Mah(3.6V-600Mah),Perfusor Compact,Unit,Just In Time,Centralized,na,Biomedical,No,5,40,175.0,201.25,B.Braun,Active,0,14
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2700-004,SPO2 Nellcor Interm Cable,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,5,550.0,900.0,DRAEGER,Active,0,1
-BP0025,Sensors/ Detectors,01-0901-0104-001,Skin Temp Probe (CM-6450Y),V-2100g,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,650.0,900.0,ATOM,Active,0,2
-BP0028,Transducers/ Probes,01-0303-0701-002,Ultrasound Tranducer,Fm 200,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,4500.0,7000.0,Philips,Active,0,2
-BP0003,Bulbs/ Lamps,01-0403-0401-010,Bulb 15v 150W,na,Unit,One Off,Company Site Office,na,Biomedical,No,0,15,42.0,50.0,Siemens,Active,0,1
-BP0026,Solenoids/ Valves/ Gauges,01-1903-0101-002,BP SET MANUAL Rubber Ball with Control Valve,Accoson,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,100,16.5,50.0,ACCOSON,Active,0,6
-BP0025,Sensors/ Detectors,01-2202-1701-003,Exhalation Flow Sensor MT for E360,E360,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,300.0,500.0,NEWPORT,Active,0,2
-BP0013,Heater Elements,01-0803-0105-009,Heater Wire adaptor dual 900MR805 humidifier MR850,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,598.0,700.0,Fisher & Paykel,Active,0,1
-BP0012,Filters,01-0901-0101-002,FILTER ATOM,V850,Unit,Just In Time,Company Site Office,na,Biomedical,No,10,30,110.0,150.0,Atom,Active,0,0
-BP0010,Electronic Components,01-2401-0101-005,FUSE,Kxo-50f,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,50,0.4,20.0,TOSHIBA,Active,0,498
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-1101-001,ECG 10 LEAD MORTARA,Eli 250,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,2,125.0,300.0,MORTARA,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0503-006,5-Lead Trunk Cable,S/5 Ccm,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,5,200.0,500.0,na,Active,0,0
-BP0025,Sensors/ Detectors,01-2202-1103-001,Oxygen Sensor HAMILTON,Hamilton T1,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,1000.0,2000.0,na,Active,0,6
-BP0011,Equipment Specific Parts,01-2305-0101-004,User Interface Assembly,750,Unit,One Off,Company Site Office,na,Biomedical,No,0,15,680.0,900.0,na,Active,0,2
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-2305-0101-002,Swivel Air Hose With sensor,750,Unit,One Off,Company Site Office,na,Biomedical,No,0,15,720.0,900.0,na,Active,0,4
-BP0019,O-Rings/ Belts/ Seals/ Gaskets/ Washers,01-0207-0101-003,GREEN BELT,Lactina Electric Plus,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,198.0,300.0,na,Active,0,3
-BP0001,Batteries/ UPS,01-0209-0000-002,BATTERY DOPPLER NICOLET,Imexdop Ct+,Unit,One Off,Company Site Office,na,Biomedical,No,0,15,150.0,300.0,na,Active,0,15
-BP0012,Filters,01-1812-0401-001,Carbon Cartrid filter 10,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,20,14.0,20.0,na,Active,0,2
-BP0012,Filters,01-1812-0402-001,Cartridge filter imicon 10,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,20,14.0,20.0,na,Active,0,18
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0903-0503-001,Cover Syringe pump,IVAC PCAM,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,260.0,500.0,na,Active,0,5
-BP0025,Sensors/ Detectors,01-1604-2606-001,Spo2 Extension sensor,IntelliVue MP20,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,15,150.0,300.0,Philips,Active,0,10
-BP0003,Bulbs/ Lamps,01-1301-1001-001,Halogen Bulb 6V 30W (Philips),na,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,10,96.0,150.0,Philips,Active,0,3
-BP0001,Batteries/ UPS,01-1603-2601-003,Rechargeable Batttery,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,10,525.0,800.0,Mindray,Active,0,1
-BP0004,Cables/ Lead Wires (or any part of it),01-2203-0403-001,FLOW SENSOR CONECTOR CABLE 8416600,Babylog VN500,Unit,Just In Time,Company Site Office,na,Biomedical,No,2,5,943.0,1200.0,DRAEGER,Active,0,0
-BP0003,Bulbs/ Lamps,01-1912-0201-002,HALOGEN Bulb Derung 24v 75w,HS-100,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,20,75.0,200.0,na,Active,0,11
-BP0011,Equipment Specific Parts,01-0909-0200-004,Battery Oralix,Or-1500h,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,5,10,300.0,360.0,na,Active,0,14
-BP0011,Equipment Specific Parts,01-1301-0109-001,Bulb mercury short ARC HBO 100/2,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,0,30,480.0,700.0,OLYMPUS,Active,0,6
-BP0013,Heater Elements,01-0803-0105-002,900MR754 Heater Wire,Mr850,Unit,One Off,Company Site Office,na,Biomedical,No,0,5,300.0,500.0,Fisher & Paykel,Active,0,0
-BP0013,Heater Elements,01-0803-0105-012,Heater Wire Adaptor 900MR559,na,Unit,One Off,Company Site Office,na,Biomedical,No,0,10,288.0,500.0,Fisher & Paykel,Active,0,10
-BP0011,Equipment Specific Parts,01-1201-0101-006,LAMB CARTRIDGE ASSY 6 SERIES )(608125-501),6-Series,Unit,One Off,Company Site Office,na,Biomedical,No,0,10,190.0,500.0,WELCH ALLYN,Active,0,0
-BP0001,Batteries/ UPS,01-1502-0206-001,Lithium ION Battery 3.6V(Red),Keeler Profesional,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,5,480.0,1000.0,KEELER,Active,0,0
-BP0003,Bulbs/ Lamps,01-0306-0303-001,Halogen Lamp,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,2,5,1571.0,2000.0,na,Active,0,3
-BP0001,Batteries/ UPS,01-0903-0207-003,Battery Pack BP55,Top 5500,Unit,One Off,Company Site Office,na,Biomedical,No,1,15,110.0,250.0,Top,Active,0,11
-BP0008,Displays/ Backlights/ Panels,01-1601-1001-009,LCD MONITOR,Solar 8000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,380.0,500.0,na,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0102-024,LEAD CABLE ECG,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,15,250.0,500.0,Nihon Kohden,Active,0,8
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2102-001,NIBP INTERCONNECT CABLE,IntelliVue MP60,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,10,55.0,150.0,Philips,Active,0,13
-BP0001,Batteries/ UPS,01-1909-0205-010,Battery 9.6V 1.5Ah,Te-331,Unit,One Off,Company Site Office,na,Biomedical,No,1,15,150.0,300.0,Terumo,Active,0,3
-BP0006,Cuffs,01-1601-1200-003,CUFF ADULT DURABLE,Propaq CS 242,Unit,Just In Time,Company Site Office,na,Biomedical,No,2,20,90.0,100.0,WELCH ALLYN,Active,0,4
-BP0013,Heater Elements,01-0901-0601-001,Heater Elements,Pm78,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,100,500.0,700.0,na,Active,0,1
-BP0012,Filters,01-2202-0902-002,INLET FILTER (PACK OF 6 PCS),BiPAP Vision,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,75.0,100.0,Respironics,Active,0,21
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0501-007,ECG 5 Lead,As/3,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,2,250.0,400.0,na,Active,0,6
-BP0001,Batteries/ UPS,01-2202-0402-002,Rechargeable Battery (for Draeger Evita 4); Valve Regulated Lead Acid 12V 3.4Ah (LC-R123R4PG),Evita 4,Unit,One Off,Company Site Office,na,Biomedical,No,4,20,155.0,300.0,Draeger,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0102-023,3 LEAD ECG CABLE,6851k,Unit,Just In Time,Company Site Office,na,Biomedical,No,1,10,150.0,250.0,Nihon Kohden,Active,0,1
-BP0001,Batteries/ UPS,01-1603-0901-005,Rechargeable Battery 12V 2.3Ah,2000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,5,10,280.0,500.0,IVY,Active,0,12
-BP0013,Heater Elements,01-0324-0000-002,High Temperature Filament,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,10,20,512.0,600.0,na,Active,0,5
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-2602-005,Battery Li-Ion 2.4ah/26.64 wh,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,2,10,386.0,500.0,Philips,Active,0,0
-BP0011,Equipment Specific Parts,01-0803-0102-020,FISHER & PAYKEL ELECTRICAL ADAPTOR 900MR858,Mr700/730,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,5,100,336.0,500.0,Fisher & Paykel,Active,0,8
-BP0012,Filters,01-1813-0000-002,Cartridge filter big blue 20,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,5,15,110.0,250.0,Fresenius,Active,0,9
-BP0001,Batteries/ UPS,01-1601-1101-001,Battery Pack 8.4V 8.0 Ah Ge Dash 2500,Dash 2500,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,10,1125.0,1500.0,na,Active,0,3
-BP0025,Sensors/ Detectors,01-1601-0703-001,Durasensor Adult Finger Clip Sensor,Sc7000,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,10,400.0,550.0,Siemens,Active,0,1
-BP0003,Bulbs/ Lamps,01-0605-0103-001,SLIT LAMP BULB TAPCON HALOGEN,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,5,10,21.0,30.0,Topcon,Active,0,12
-BP0012,Filters,01-1813-0001-001,Bacteria Filter 10,Mx-11,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,15,11.0,20.0,Fresenius,Active,0,11
-BP0012,Filters,01-1813-0001-002,Cartridge filter imicon 20,Mx-11,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,15,20.0,45.0,Fresenius,Active,0,0
-BP0025,Sensors/ Detectors,01-0803-0105-008,Temperature Probe 900MR869,na,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,10,789.0,1000.0,Fisher & Paykel,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0303-005,10 Lead ECG Cable Kenz 108,Kenz 108,Unit,Just In Time,Company Site Office,na,Biomedical,No,5,15,125.0,143.75,Suzuken,Active,0,12
-BP0025,Sensors/ Detectors,01-0803-0102-003,FISHER&PAYKEL Temperature Probe 900MR560,Mr700/730,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,16,386.0,443.9,Fisher & Paykel,Active,0,10
-BP0025,Sensors/ Detectors,01-0803-0102-019,FISHER&PAYKEL Temperature Probe 900MR860 FOR 850,Mr700/730,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,570.0,655.5,Fisher & Paykel,Active,0,0
-BP0028,Transducers/ Probes,01-0802-0503-015,Fresenius 4008S TMP Transducer Complete,4008s,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,1750.0,2012.5,FRESENIUS,Active,0,2
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0802-0503-018,Hose Red,4008s,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,40,48.0,55.2,Fresenius,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0802-0503-025,Plunger Holder 20ml,4008s,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,85.0,97.75,Fresenius,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-2406-0201-030,Rotor Board GE AMX4,Amx-4,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,5341.0,6142.15,GE,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-2406-0201-041,Fil KV Control Board GE AMX4,Amx-4,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,5002.0,5752.3,GE,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-2406-0201-043,CPU Board GE AMX4,GE AMX-4,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,5945.4,6837.21,GE,Active,0,1
-BP0001,Batteries/ UPS,01-2406-0201-045,Battery Upgrade Kit,GE AMX-4,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,3857.69,4436.34,GE,Active,0,1
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0301-003,Patient Cable,103,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,450.0,517.5,Suzuken,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0302-002,KENZ 106 10 LEAD ECG CABLE,106,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,14,800.0,920.0,Suzuken,Active,0,7
-BP0028,Transducers/ Probes,01-0303-0102-002,Toco Tranducer,M1353a,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,1175.0,1351.25,Hewlett Packard,Active,0,3
-BP0028,Transducers/ Probes,01-0303-0701-003,TOCO Avalon FEM20 Philips,Fm 200,Unit,Just In Time,Centralized,na,Biomedical,No,0,2,4400.0,5060.0,Philips,Active,0,0
-BP0021,Power Cords/ Adaptors (or any part of it),01-0502-0102-008,Plug Top 3 Pin 13amp,Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,300,5.3,6.1,Common,Active,0,6
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-1903-0101-014,Male Connector,Accoson,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,150,4.0,4.6,Accoson,Active,0,3
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-1903-0101-015,Female Connector,Accoson,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,150,2.5,2.88,Accoson,Active,0,0
-BP0012,Filters,01-1907-0101-025,CLEMENT FILTER,Suc 84100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,85.0,97.75,Clements,Active,0,9
-BP0012,Filters,01-1907-0502-001,MADELA Filter Bacterial,046-1326,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,98.0,112.7,Madela,Active,0,4
-BP0003,Bulbs/ Lamps,01-1902-0101-001,"Bulb,12V/4.2A 50W",L0185,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,20.0,23.0,Inami,Active,0,0
-BP0003,Bulbs/ Lamps,01-1902-0101-002,Bulb 6V4.5A,Inami,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,138.0,158.7,Inami,Active,0,1
-BP0003,Bulbs/ Lamps,01-1902-0201-001,Bulb 6V 4.5 A,Sl 400,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,215.0,247.25,Nidek,Active,0,0
-BP0021,Power Cords/ Adaptors (or any part of it),01-2300-0201-008,Power Cord 1.8M,Common/General,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,150,18.0,20.7,Volex,Active,0,0
-BP0006,Cuffs,01-0203-0102-003,Infant Cuff 2 Tb,9300xl/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,25,12.0,13.8,Critikon/Velcro,Active,0,37
-BP0006,Cuffs,01-0203-0102-009,Infant Cuff 1 Tb,9300xl/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,120,32.0,36.8,Critikon/Velcro,Active,0,45
-BP0006,Cuffs,01-0203-0102-011,X-Large Cuff Adult 2TB,9300xl/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,100,60.0,69.0,Critikon/Velcro,Active,0,32
-BP0006,Cuffs,01-0203-0101-003,Cuff Large Adult 1 Tb,8100/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,30,16.0,18.4,Critikon/Velcro,Active,0,50
-BP0006,Cuffs,01-0203-0301-018,Cuff Adult 1 Tb,Bp8800/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,300,30.0,34.5,Colin/Velcro,Active,0,4
-BP0006,Cuffs,01-0203-0301-002,Cuff Adult Large 2 Tb,Bp8800/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,16.0,18.4,Colin/Velcro,Active,0,0
-BP0006,Cuffs,01-0203-0301-003,Cuff Adult 2 Tb,Bp8800/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,20,500,33.0,37.95,Colin/Velcro,Active,0,23
-BP0006,Cuffs,01-0203-0301-004,Cuff Child 2 Tb,Bp8800/Local,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,30,30.0,34.5,Colin/Velcro,Active,0,36
-BP0008,Displays/ Backlights/ Panels,01-0903-0201-010,TOP 3300 FRONT PANEL ASSEMBLY (T6330516(5) ),Top 3100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,2067.0,2377.05,Top,Active,0,0
-BP0003,Bulbs/ Lamps,01-1902-0302-001,BULB SLIT LAMP 6V 4.5A W/CENTER HAAG STREIT BM900,Bm900,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,70.0,80.5,Haag-Streit,Active,0,0
-BP0021,Power Cords/ Adaptors (or any part of it),01-1903-0701-001,Power Adaptor,Hem-907,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,7,80.0,92.0,Omron,Active,0,0
-BP0021,Power Cords/ Adaptors (or any part of it),01-0203-1201-002,POWER DAPTOR HEM 907 OMRON,Hem-907,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,68.0,78.2,Omron,Active,0,2
-BP0025,Sensors/ Detectors,01-2202-0401-006,DRAGER BABYLOG 8000 OXYGEN CELL 6850645 (GOLD PACKING) (OEM OOM201 ),Fabius GS,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,10,974.0,1120.1,Draeger,Active,6,0
-BP0025,Sensors/ Detectors,01-2203-0401-008,Oxygen Sensor Capsule,Babylog 8000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,80.0,92.0,Draeger,Active,0,0
-BP0025,Sensors/ Detectors,01-2202-1401-001,Oxygen Sensor,Servo 300,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,350.0,402.5,Marquet,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-1000-002,MARQUETTE EXTENSION SPO2 SENSOR,Solar 8000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,300.0,345.0,Marquet,Active,0,3
-BP0025,Sensors/ Detectors,01-2202-1901-002,EXTENAL MEDICAL OXYGEN SENSOR MAX-250E,Avea,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,15,440.0,506.0,Viasys Vela,Active,6,4
-BP0001,Batteries/ UPS,01-1603-0103-001,Rechargeable Battery 6V,N-195,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,300.0,345.0,Nellcor,Active,0,0
-BP0001,Batteries/ UPS,01-1603-0106-004,Rechargeable Battery 6V,Nbp 290,Unit,Just In Time,Centralized,na,Biomedical,No,0,30,65.0,74.75,Nellcor,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0901-001,MASIMO SPO2 FINGER SENSOR ADULT LNOP DCI,2000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,30,580.0,667.0,Ivy,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0901-006,SPO2 finger sensor child masimo,2000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,12,740.0,851.0,Ivy,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-1000-001,MARQUETTE SPO2 ADAPTOR CABLE HELLIGE,Solar 8000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,1130.0,1299.5,Marquet,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-1705-008,MASIMO EXTENSIN CABLE M-LNCS-10,Radical,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,28,600.0,690.0,Masimo,Active,0,3
-BP0003,Bulbs/ Lamps,01-1201-0201-002,Bulb PENLON 55092,Penlon,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,50.0,57.5,Penlon,Active,0,6
-BP0011,Equipment Specific Parts,01-1302-0101-004,Pot Meter,Myomed 432,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,105.0,120.75,Jh-Enraf,Active,0,0
-BP0011,Equipment Specific Parts,01-1302-0101-005,"Strap,250X3Cm",Myomed 432,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,7,1980.0,2277.0,Jh-Enraf,Active,0,0
-BP0003,Bulbs/ Lamps,01-1602-0101-001,MADELA LAMP PHOTOTHERAPY 18w/71,na,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,500,25.0,28.75,Osram,Active,0,47
-BP0003,Bulbs/ Lamps,01-1504-0101-006,BULB KILLER VISTA 2.8V 6 1011-P-7042,Vista,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,95.0,109.25,Keeler,Active,0,1
-BP0003,Bulbs/ Lamps,01-1504-0101-003,Bulb 2.5V,Vista,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,4,175.0,201.25,Keeler,Active,0,0
-BP0018,Motors/ Micromotors/ Carbon brushes,01-0802-0502-005,Fresenius 4008S Stepper Motor,4008b,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,3150.0,3622.5,Fresenius,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0601-0201-002,Retractile Cable,HS-100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,105.0,120.75,Huntleigh,Active,0,0
-BP0007,Diaphragms/ Pumps,01-0802-0502-008,Fresenius 4008S Concentrate Pump Assy Complete,4008b,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,2080.0,2392.0,Fresenius,Active,0,0
-BP0007,Diaphragms/ Pumps,01-0802-0501-004,Fresenius 4008S Gear Pump Head,A2008d,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,4,1180.0,1357.0,Fresenius,Active,0,1
-BP0001,Batteries/ UPS,01-0503-0302-001,Rechargeable Battery 4.6V 700Mah,106,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,80.0,92.0,Suzuken,Active,0,0
-BP0001,Batteries/ UPS,01-0503-0303-001,SUZUKENZ 108 RECHARGEABLE BATTERY 12V 1200MAH,108,Unit,Just In Time,Centralized,na,Biomedical,No,0,11,480.0,552.0,Suzuken,Active,0,10
-BP0021,Power Cords/ Adaptors (or any part of it),01-0502-0102-003,3 Pin Plug Adaptor,Icc300,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,100,6.9,7.94,Erbe,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0601-001,Ecg Cable,Lifescope,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,600.0,690.0,Nihon Kohden,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0103-012,PHILIPS LEAD 5 LEAD ECG CABLE M1633A,78353a,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,351.0,403.65,Hewlett Packard,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0106-002,Adaptor Cable 12Pin to 9Pin,M2601a,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,1200.0,1380.0,Hewlett Packard,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0401-0201-002,Patient Cable,Cardiolife TEC-7100K,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,350.0,402.5,Nihon Kohden,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0503-0102-011,Chest Electrode Paediatric Complete,6851k,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,36.3,41.75,Nihon Kohden,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0101-002,"PHILIPS 3 Lead Trunk Cable, M1510A",78834,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,16,125.0,143.75,Hewlett Packard,Active,0,4
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0101-003,PHILIPS 3 LEAD ECG CALBLE M1613A,78834,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,240.0,276.0,Hewlett Packard,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0101-005,EXTENSION PHILIPS 1900B,78834,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,630.0,724.5,Hewlett Packard,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0103-001,3 Lead Cable,78353a,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,375.0,431.25,Hewlett Packard,Active,0,0
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0203-0301-009,Air Hose 3.5m CRITIKON,Bp8800,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,15,62.0,71.3,Colin,Active,0,0
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0203-0302-004,Tube L Mini,Bp8000,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,20,58.4,67.16,Colin,Active,0,0
-BP0003,Bulbs/ Lamps,01-0305-0101-001,"Bulb, 6.2V0.5A",Clement Clarke,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,699.0,803.85,Clements,Active,0,0
-BP0001,Batteries/ UPS,01-0503-0102-002,Rechargeable Battery,6851k,Unit,Just In Time,Centralized,na,Biomedical,No,0,47,163.0,187.45,Nihon Kohden,Active,0,0
-BP0001,Batteries/ UPS,01-0401-0201-001,NIHON KOHDEN TEC-7100K BATTERY,Cardiolife TEC-7100K,Unit,Just In Time,Centralized,na,Biomedical,No,0,14,150.0,172.5,Nihon Kohden,Active,0,3
-BP0001,Batteries/ UPS,01-0401-0201-004,Rechargeable Battery Lcs-2912Nk,Cardiolife TEC-7100K,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,920.0,1058.0,Nihon Kohden,Active,0,11
-BP0001,Batteries/ UPS,01-0503-0102-022,Rechargeable Battery 12V 1.9Ah,6851k,Unit,Just In Time,Centralized,na,Biomedical,No,0,15,450.0,517.5,Nihon Kohden,Active,0,0
-BP0001,Batteries/ UPS,01-0503-0105-001,NIHON KOHDEN 2012NK BATTERY,Kics 2012nk,Unit,Just In Time,Centralized,na,Biomedical,No,0,3,150.0,172.5,Nihon Kohden,Active,0,2
-BP0001,Batteries/ UPS,01-1604-1801-001,Battery 12V 3700mAH,2300 Series,Unit,Just In Time,Centralized,na,Biomedical,No,0,2,1100.0,1265.0,Nihon Kohden,Active,0,0
-BP0001,Batteries/ UPS,01-0903-0103-010,Battery Rechargeable W/Connector 7.2V,Infusomat P,Unit,Just In Time,Centralized,na,Biomedical,No,0,20,160.0,184.0,B.Braun,Active,0,25
-BP0001,Batteries/ UPS,01-0802-0201-056,Battery,Hd-Secura,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,150.0,172.5,B.Braun,Active,0,0
-BP0001,Batteries/ UPS,01-0903-0101-002,Rechargeable Battery 7.2V 1.8Ah,Dropmat,Unit,Just In Time,Centralized,na,Biomedical,No,1,10,159.0,182.85,B.Braun,Active,0,0
-BP0001,Batteries/ UPS,01-0903-0104-001,Battery Ifusomat Bbraun FM,Infusomat Fm,Unit,Just In Time,Centralized,na,Biomedical,No,0,30,160.0,184.0,B.Braun,Active,0,9
-BP0001,Batteries/ UPS,01-0903-0205-002,Rechargeable Battery 9.63V 1.5Ah,Top 5200,Unit,Just In Time,Centralized,na,Biomedical,No,0,20,120.0,138.0,Top,Active,0,1
-BP0001,Batteries/ UPS,01-0903-0201-005,Rechargeable Battery D84:D8712V 900MahTOP 3100 Battery,Top 3100,Unit,Just In Time,Centralized,na,Biomedical,No,0,40,150.0,172.5,Top,Active,0,25
-BP0001,Batteries/ UPS,01-0903-0203-001,Rechargeable Battery,Top 2200,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,145.0,166.75,Top,Active,0,0
-BP0001,Batteries/ UPS,01-1909-0101-005,RECHARGEABLE BATTERY TOP 5300 12V 700MAH,Top 5100,Unit,Just In Time,Centralized,na,Biomedical,No,0,11,217.0,249.55,Top,Active,0,49
-BP0025,Sensors/ Detectors,01-0903-0201-001,Drop Sensor T31 (88t),Top 3100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,350.0,402.5,Top,Active,0,0
-BP0001,Batteries/ UPS,01-1909-0201-001,DRAGER OXYLOG 2000 BATTERY,Stc523,Unit,Just In Time,Centralized,na,Biomedical,No,0,13,100.0,115.0,Terumo,Active,0,1
-BP0001,Batteries/ UPS,01-1909-0201-017,Battery,Stc523,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,150.0,172.5,Terumo,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0901-0701-003,Corner Bracket,Amenic,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,380.0,437.0,Ameda,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0901-0201-013,Corner Bracket,Amelette,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,55,46.0,52.9,Ameda,Active,0,23
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0901-0202-001,AMEDA Tube Grommet,T1500,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,4,90.0,103.5,Ameda,Active,0,4
-BP0025,Sensors/ Detectors,01-0903-0101-009,Drop Sensor Complete Infusomat,Dropmat,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,390.0,448.5,B.Braun,Active,0,0
-BP0025,Sensors/ Detectors,01-0903-0103-003,"Infusomat, Drop Sensor Complete",Infusomat,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,380.0,437.0,B.Braun,Active,0,4
-BP0025,Sensors/ Detectors,01-0903-0102-010,B.BRAUN Drop Sensor Complete 34502629,871504/1,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,12,377.0,433.55,B.Braun,Active,0,8
-BP0013,Heater Elements,01-0803-0102-015,Element Replacement Kit,Mr700/730,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,132.0,151.8,Fisher & Paykel,Active,0,0
-BP0013,Heater Elements,01-0803-0102-001,Heater Wire,Mr700/730,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,400.0,460.0,Fisher & Paykel,Active,0,0
-BP0026,Solenoids/ Valves/ Gauges,01-0802-0503-013,Solenoid Valve - Dual Port,4008s,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,179.0,205.85,Fresenius,Active,0,4
-BP0026,Solenoids/ Valves/ Gauges,01-0802-0503-029,Fresenius 4008S Pressure reducing valve,4008s,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,4,348.11,400.33,Fresenius,Active,0,1
-BP0012,Filters,01-0901-0304-003,AIR SHIELD FILTER PACK OF 4 C400 & 450,C400 & 450,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,100,46.85,53.88,Air Shields,Active,0,21
-BP0012,Filters,01-0901-0302-003,Air Filter (Pack Of 4),C100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,200,225.0,258.75,Air Shields,Active,0,0
-BP0012,Filters,01-0901-0302-027,Bacterial Filter,C100,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,248.0,285.2,Air Shields,Active,0,0
-BP0003,Bulbs/ Lamps,01-2602-0200-015,BULB HALOGEN 12V 50V (LEICA),HS-100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,320.0,368.0,Leica,Active,0,3
-BP0003,Bulbs/ Lamps,01-1305-0101-001,Halogen Bulb 12V 50W,M690,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,290.0,333.5,Leica,Active,0,0
-BP0003,Bulbs/ Lamps,01-1301-0604-001,BULB OSRAM 64261 12V 30W,Dmls,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,60.0,69.0,Leica,Active,0,17
-BP0009,Electrodes,01-0504-0101-004,Potassium Electrode,M614,Unit,Just In Time,Centralized,na,Biomedical,Yes,0,2,721.6,829.84,Chiron,Active,3,0
-BP0009,Electrodes,01-0504-0101-013,"Electrode,Refill Cassette",M614,Unit,Just In Time,Centralized,na,Biomedical,Yes,0,1,1306.0,1501.9,Chiron,Active,3,0
-BP0009,Electrodes,01-0202-0101-001,"Electrode,Po2",M238,Unit,Just In Time,Centralized,na,Biomedical,Yes,0,3,1724.0,1982.6,Chiron,Active,3,0
-BP0009,Electrodes,01-0202-0101-003,"Electrode,Ph",M238,Unit,Just In Time,Centralized,na,Biomedical,Yes,0,3,600.0,690.0,Chiron,Active,3,0
-BP0003,Bulbs/ Lamps,01-1301-0000-007,"BULB OLYMPUS 6V,10WGE (AX2017)",Chz Series,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,27,40.0,46.0,Olympus,Active,0,11
-BP0003,Bulbs/ Lamps,01-1301-0101-001,Bulb 6V 20W,Olympus,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,86,35.0,40.25,Olympus,Active,0,46
-BP0003,Bulbs/ Lamps,01-1301-0102-013,Bulb 6V 30W (Olympus),Ch Series 7 Bh Series,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,100,35.0,40.25,Olympus,Active,0,0
-BP0001,Batteries/ UPS,01-2300-0201-002,Battery AAA (Alkaline),Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,20,1000,1.6,1.84,Energizer,Active,0,1
-BP0001,Batteries/ UPS,01-2300-0201-003,Battery C (Alkaline),Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,600,3.7,4.26,Energizer,Active,0,175
-BP0001,Batteries/ UPS,01-2300-0201-004,Battery D (Alkaline),Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,400,4.1,4.72,Energizer,Active,0,49
-BP0001,Batteries/ UPS,01-2300-0201-005,Battery 9V (Alkaline),Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,200,6.25,7.19,Energizer,Active,0,26
-BP0001,Batteries/ UPS,01-0203-0101-002,CRITIKON 8100 Battery,8101,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,120.0,138.0,Critikon,Active,0,4
-BP0001,Batteries/ UPS,01-0203-0104-003,Battery 6V,Dinamap Procare 300,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,80.0,92.0,Critikon,Active,0,0
-BP0001,Batteries/ UPS,01-0203-0403-001,Rechargeable Battery 6V,Spot Vital,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,80.0,92.0,Welch Allyn,Active,0,0
-BP0001,Batteries/ UPS,01-1201-0101-008,Battery Rech. 3.6V 1.8Ah,6-Series,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,580.0,667.0,Welch Allyn,Active,0,1
-BP0001,Batteries/ UPS,01-1502-0101-011,Rechargeable Battery 3.5V,Welch Allyn,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,235.0,270.25,Welch Allyn,Active,0,0
-BP0003,Bulbs/ Lamps,01-2404-0101-004,Halogen Bulb 12V 100W 6834 FO,Polydoros,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,101,30.0,34.5,Siemens,Active,0,12
-BP0003,Bulbs/ Lamps,01-2406-0301-001,"Bulb,Collimator,12v 100w (Philips 64625) 50Hr",Mobilett B,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,7.8,8.97,Siemens,Active,0,14
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0202-0102-006,Sample & Reagent Tube Kit,M248,Unit,Just In Time,Centralized,na,Biomedical,No,0,2,940.0,1081.0,Chiron,Active,0,0
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0202-0102-011,Pre-Heater Tubing Kit,M248,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,800.0,920.0,Chiron,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0401-020,OXIBAND ADULT / NEONATAL SENSOR,Npb 190,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,500.0,575.0,Nellcor,Active,0,1
-BP0025,Sensors/ Detectors,01-1603-0201-002,Oxi-Clip Finger Sensor,4500,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,1520.0,1748.0,Invivo,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-2201-006,GRASEBY SOLARIS SPO2 FINGER SENSOR ADULT,340,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,600.0,690.0,Palco Lab,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0701-013,"Ecg 5 Lead , Grabber Set Iec",Sc6000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,350.0,402.5,Siemens,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0702-002,DATEX OHMEDA 3 LEAD WIRE,Sg9000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,337.0,387.55,Siemens,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0703-002,3 LEAD WIRE,Sc7000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,610.0,701.5,Siemens,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-0901-001,Spo2 Extension Cable,Sc7000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,25,800.0,920.0,Siemens,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0101-001,NELLCOR SPO2 Extension Cable Sensor DEC-8,N-185,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,40,138.0,158.7,Nellcor,Active,0,6
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0104-001,Extension Cable Symphony,N3000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,11,740.0,851.0,Nellcor,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0104-007,NELLCOR SPO2 Extension Cable Original DOC 10,N3000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,138.0,158.7,Nellcor,Active,0,4
-BP0025,Sensors/ Detectors,01-1603-0104-003,"NELLCOR SPO2 FINGER SENSOR Pediatric Spot-Check, Dura-Y Sensor",N3000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,16,500.0,575.0,Nellcor,Active,0,1
-BP0025,Sensors/ Detectors,01-1603-0102-001,NELLCOR SPO2 FINGER CLIP SPO2 SENSOR DS100A,N-190,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,210.0,241.5,Nellcor,Active,0,44
-BP0025,Sensors/ Detectors,01-1603-0103-002,Dura-Y Multi Site Sensor,N-195,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,630.0,724.5,Nellcor,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0103-006,Oxygen Sensor Adult/Neonatal Oxiband,N-195,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,500.0,575.0,Nellcor,Active,0,0
-BP0003,Bulbs/ Lamps,01-1201-0101-004,Bulb WELCH ALLYN 08500,6-Series,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,55.0,63.25,Welch Allyn,Active,0,3
-BP0003,Bulbs/ Lamps,01-1502-0101-001,Bulb,Welch Allyn,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,250.0,287.5,Welch Allyn,Active,0,0
-BP0003,Bulbs/ Lamps,01-1502-0101-003,Bulb WELCH ALLYN 03000,Welch Allyn,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,55.0,63.25,Welch Allyn,Active,0,8
-BP0003,Bulbs/ Lamps,01-1502-0101-004,Bulb WELCH ALLYN 03400,Welch Allyn,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,52.0,59.8,Welch Allyn,Active,0,15
-BP0003,Bulbs/ Lamps,01-1502-0101-009,Bulb WELCH ALLYN 04400,Welch Allyn,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,14,55.0,63.25,Welch Allyn,Active,0,1
-BP0003,Bulbs/ Lamps,01-1203-0301-001,Lamp For Mfi/Vdx,Udx-300,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,2,255.0,293.25,Welch Allyn,Active,0,0
-BP0003,Bulbs/ Lamps,01-1505-0101-002,Bulb Halogen 22.8V 50W,Hanaulux,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,65.0,74.75,Heraeus,Active,0,0
-BP0003,Bulbs/ Lamps,01-1505-0101-004,BULB HANAULUX BLUE 22.8V 90W 130/90 NR.56053198 (HERAEUS),Blue 130/90,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,81,200.0,230.0,Hanaulux,Active,0,8
-BP0003,Bulbs/ Lamps,01-1301-0603-001,BULB PHILIPS 409843 TYPE 6550 15V 150W 409843,Mel 61,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,27.0,31.05,na,Active,0,1
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-1601-0503-010,Oxytip Interconnect/Universal,S/5 Ccm,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,23,10.0,11.5,na,Active,0,0
-BP0001,Batteries/ UPS,01-0901-0304-008,Rechargeable Battery 8.4V 300Ah,C400 & 450,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,280.0,322.0,na,Active,0,0
-BP0001,Batteries/ UPS,01-1603-1401-001,AIR SHIELD C100 Rechargeable Battery 6V 2.5Ah,S/5 Ccm,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,80.0,92.0,na,Active,0,5
-BP0001,Batteries/ UPS,01-1603-1403-002,Battery 12V,Biox 3740,Unit,Just In Time,Centralized,na,Biomedical,No,0,3,300.0,345.0,na,Active,0,0
-BP0001,Batteries/ UPS,01-1601-0201-039,Rechargeable Battery 12V,90385,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,120.0,138.0,na,Active,0,0
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-1907-0101-003,ESHMAN TAPERED CONNECTOR,Suc 84100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,7.5,8.63,na,Active,0,7
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-1401-001,300 Series 3 Lead Trunk Cable 3M/10',S/5 Compact,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,500.0,575.0,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0503-013,DATEX OHMEDA Spo2 Extension Cable (OXY-OL3),S/5 Ccm,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,150.0,172.5,na,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-1602-0503-003,ECG Trunk Cable,S/5 Ccm,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,4,190.0,218.5,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0503-007,Oxytip Interconnect Cable,S/5 Ccm,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,800.0,920.0,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0402-004,SPO2 Extension Cable,S/5,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,27,135.0,155.25,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-1405-002,EXTENSION CABLE TS-M3,Trusat,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,14,290.0,333.5,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-1401-003,EXTENSION CABLE TS-N3,S/5,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,352.0,404.8,na,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0201-004,NOVAMETRIX SPO2 CABLE ADAPTOR NOR,90385,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,11,360.0,414.0,na,Active,0,5
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0201-009,3 Lead Wire Set,90385,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,190.0,218.5,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0201-010,SPACELAB 3 Lead Ecg Trunk Cable,90385,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,11,345.0,396.75,na,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0201-012,3 Lead Ecg Shilded Patient Cable For Pcms Only,90385,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,90.0,103.5,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0201-013,5 Lead Ecg Shilded Patient Cable For 90600/90700,90385,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,300.0,345.0,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0501-003,Ecg Cable,As/3,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,300.0,345.0,na,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0401-027,SPO2 Extension Cable,S/5,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,180.0,207.0,na,Active,0,0
-BP0025,Sensors/ Detectors,01-2202-0000-003,Oxygen Sensor C-1,7200,Unit,Fast Moving Item,Company Site Office,na,Biomedical,Yes,1,10,145.0,166.75,na,Active,6,0
-BP0025,Sensors/ Detectors,01-2202-0101-005,Flow Sensor Q2 W/Eprom,7200,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,3750.0,4312.5,na,Active,0,1
-BP0025,Sensors/ Detectors,01-2202-0101-006,Exhalation Sensor (Q3/T3),7200,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,2,3400.0,3910.0,na,Active,0,0
-BP0025,Sensors/ Detectors,01-2202-1501-002,DATEX OHMEDA FLOW SENSOR 1503-3856-000 (PENDEK),Aestiva 5,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,388.0,446.2,na,Active,0,7
-BP0025,Sensors/ Detectors,01-1601-0503-001,Skin Temperature Probe,S/5 Ccm,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,321.0,369.15,na,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-0503-004,Oxytip Finger Sensor,S/5 Ccm,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,22,315.0,362.25,na,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-0503-011,Spo2 Finger Sensor,S/5 Ccm,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,645.0,741.75,na,Active,0,0
-BP0022,Power Supply Unit (PCB or Module)/ Transfomer,01-0901-0302-020,Retrokit Power,C100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,520.0,598.0,na,Active,0,0
-BP0022,Power Supply Unit (PCB or Module)/ Transfomer,01-0803-0103-002,Power PCB Assembly,900mr,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,1267.0,1457.05,na,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-1402-002,Spo2 Reusable Finger Sensor Oxy-F4-H,3800,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,1250.0,1437.5,na,Active,0,0
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-1601-0502-008,PM KIT As/5,S/5,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,18,1000.0,1150.0,na,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-0901-0302-021,Display Board Pcb,C100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,1000.0,1150.0,na,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-0803-0103-001,Control PCB Assembly,900mr066,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,1267.0,1457.05,na,Active,0,0
-BP0018,Motors/ Micromotors/ Carbon brushes,01-0901-0306-001,Fan Motor,Ti-100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,1800.0,2070.0,na,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-0201-003,NOVAMETRIX SPO2 PROBE FINGER ADULT,90385,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,11,950.0,1092.5,na,Active,0,0
-BP0011,Equipment Specific Parts,01-1907-0101-001,Suction Jar Shatterproof Plastic,Suc 84100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,1350.0,1552.5,na,Active,0,0
-BP0011,Equipment Specific Parts,01-1907-0102-006,CLEMENT Sp BLUE Inlet Nipple,82620,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,30,35.0,40.25,na,Active,0,3
-BP0028,Transducers/ Probes,01-1601-0201-041,Bd'S Pressure Tranducer P23Xl-1,90385,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,3750.0,4312.5,na,Active,0,0
-BP0028,Transducers/ Probes,01-1601-0201-033,ARGON (BD) Pressure Transducer P23xl,90385,Unit,Just In Time,Centralized,na,Biomedical,No,0,7,1500.0,1725.0,na,Active,0,1
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-1907-0101-002,ESHMAN SPARE LID FOR RECEIVED JAR,Suc 84100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,480.0,552.0,na,Active,0,0
-BP0025,Sensors/ Detectors,01-0901-0101-001,DYNAL Skin Temp Probe,V850,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,300.0,345.0,ATOM,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-1301-006,PHILIPS SPO2 FINGER SENSOR CHILE M1193A,V24,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,650.0,747.5,AGILENT,Active,0,2
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-1301-003,8-12 Pin Spo2 Sensor Adaptor Cable,V24,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,250.0,287.5,AGILENT,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-1301-004,3-Lead Ecg Patient Trunk Cable Aam,V24,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,390.0,448.5,AGILENT,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-1301-005,PHILIPS 3 LEAD ECG MINI CLIP M1608,V24,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,3,208.0,239.2,AGILENT,Active,0,1
-BP0006,Cuffs,01-2002-0101-001,Cuff Cylindrical 18 Ats,Ats 1500/2000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,460.0,529.0,Zimmer,Active,0,2
-BP0006,Cuffs,01-2002-0101-006,Cuff Cylindrical 30 Ats,Ats 1500/2000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,460.0,529.0,Zimmer,Active,0,3
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-2202-0302-015,Maintenance Kit 3000H,Sv300,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,7,1163.0,1337.45,SIEMENS,Active,0,0
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-2202-0303-007,Maintenance Kit 5000H,Sv300,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,7,990.0,1138.5,SIEMENS,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-2202-0302-019,Air Module,Sv300,Unit,Just In Time,Centralized,na,Biomedical,No,0,2,10500.0,12075.0,SIEMENS,Active,0,0
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-2202-0401-007,CONNECTOR SPRILOG SENSOR,Evita,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,104.38,120.04,Draeger,Active,0,13
-BP0006,Cuffs,01-0203-0102-001,Adult Cuff,9300xl,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,79.0,90.85,CRITIKON,Active,0,0
-BP0006,Cuffs,01-0203-0103-001,Small Adult Cuff,1846sx/Bp8800,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,166.9,191.94,CRITIKON,Active,0,0
-BP0006,Cuffs,01-0203-0103-002,Child Cuff,1846sx,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,54.0,62.1,CRITIKON,Active,0,3
-BP0019,O-Rings/ Belts/ Seals/ Gaskets/ Washers,01-2202-0801-007,O-Ring,Ref-Vent 100-V,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,11.0,12.65,Ulco,Active,0,2
-BP0019,O-Rings/ Belts/ Seals/ Gaskets/ Washers,01-0101-0101-013,Seal/Bodok,Elite 615,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,210,8.0,9.2,Ulco,Active,0,2
-BP0011,Equipment Specific Parts,01-0101-0101-036,MK4 STAINLESS STELL MEDICAL AIR,Elite 615,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,40,65.0,74.75,Ulco,Active,0,23
-BP0011,Equipment Specific Parts,01-0104-0101-005,Silencer,Ev500,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,2.4,2.76,Ulco,Active,0,0
-BP0011,Equipment Specific Parts,01-0101-0101-032,1/2 Clip,Elite 615,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,50,1.1,1.27,Ulco,Active,0,0
-BP0011,Equipment Specific Parts,01-0101-0101-033,9/16 Clip,Elite 615,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,50,1.3,1.5,Ulco,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0203-0301-007,COLIN BP 8800 Front Case,Bp8800,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,733.0,842.95,Colin,Active,0,1
-BP0011,Equipment Specific Parts,01-0203-0302-005,COLIN Luer Lock Fitting,Bp8000,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,32,59.7,68.66,Colin,Active,0,14
-BP0006,Cuffs,01-1903-0101-003,Cuff Complete Adult,Accoson,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,200,12.5,14.38,ACCOSON,Active,0,0
-BP0006,Cuffs,01-1903-0101-005,Cuff Complete Pead ACCOSON,Accoson,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,10.0,11.5,ACCOSON,Active,0,3
-BP0006,Cuffs,01-1903-0101-019,Bp Cuff Bandage Adult Acoson,Accoson,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,10.0,11.5,ACCOSON,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-1909-0305-001,E Module,Perfusor Compact S,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,950.0,1092.5,B.BRAUN,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-0903-0105-001,N MODULE (220-240V) B BRAUN 34506683,Perfusor Compact,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,400.0,460.0,B.BRAUN,Active,0,2
-BP0015,Keyboards/ Keypads/ Remotes,01-0903-0104-006,Foil Keyboard BBRAUN,Infusomat Fm,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,200.0,230.0,B.BRAUN,Active,0,1
-BP0001,Batteries/ UPS,01-0901-0105-001,RECHARGEABLE BATTERY ATOM 12V,V-850/80,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,475.0,546.25,Atom,Active,0,0
-BP0003,Bulbs/ Lamps,01-1602-0101-002,MEDELA LAMP BODY MADELA,Medela,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,1495.0,1719.25,MEDELA,Active,0,3
-BP0003,Bulbs/ Lamps,01-1602-0101-004,MEDELA Lamp Grid MADELA,38,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,685.0,787.75,MEDELA,Active,0,6
-BP0003,Bulbs/ Lamps,01-1602-0201-002,PHOTHOTHERAPY LAMP PHOTOTHERAPY TL20/52,Atom/Philips,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,200,21.0,24.15,ATOM/philips,Active,0,54
-BP0003,Bulbs/ Lamps,01-1602-0201-003,PHOTOTHERAPY LAMP TLD 30/03,Atom/Philips,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,26.0,29.9,ATOM/philips,Active,0,250
-BP0003,Bulbs/ Lamps,01-1602-0201-007,PHOTOTHERAPY LAMP 40/03,Atom/Philips,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,10,200,31.0,35.65,ATOM/philips,Active,0,25
-BP0025,Sensors/ Detectors,01-1603-0401-008,Po Finger Clip Sensor,3740,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,15,323.0,371.45,OHMEDA,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0401-009,Po Ohmeda Flex 11 Sensor,3740,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,300.0,345.0,OHMEDA,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0401-010,Ear Clip Sensor,3740,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,150.0,172.5,OHMEDA,Active,0,0
-BP0007,Diaphragms/ Pumps,01-0903-0105-002,A MODULE B Braun Pump,Perfusor Compact,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,712.0,818.8,B.BRAUN,Active,0,1
-BP0001,Batteries/ UPS,01-1601-0701-004,Battery,Sc6000,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,400.0,460.0,SIEMENS,Active,0,0
-BP0011,Equipment Specific Parts,01-0903-0201-009,TOP 3300 HANDLE MAIN UNIT (T6335602(2)),Top 3100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,76.0,87.4,TOP,Active,0,0
-BP0011,Equipment Specific Parts,01-1909-0101-004,TOP 5100 Power Regulator KWS10-15,Top 5100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,26,250.0,287.5,TOP,Active,0,7
-BP0011,Equipment Specific Parts,01-1909-0104-002,TOP 5300 Base WITH HANDLE T6535604,Top 5300,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,277.0,318.55,TOP,Active,0,1
-BP0011,Equipment Specific Parts,01-1910-0101-003,Slider Subass,Top 5300,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,15,441.0,507.15,TOP,Active,0,0
-BP0011,Equipment Specific Parts,01-1909-0201-004,TOP 5300 Clamp Unit T653-044,Stc523,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,20,190.0,218.5,TERUMO,Active,0,1
-BP0011,Equipment Specific Parts,01-1909-0204-006,Boot Unit,Te-311,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,122.0,140.3,TERUMO,Active,0,0
-BP0011,Equipment Specific Parts,01-1909-0204-007,Dial Unit,Te-311,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,60,110.0,126.5,TERUMO,Active,0,14
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-1909-0201-016,Slider Cover Unit,Stc523,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,410.0,471.5,TERUMO,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-1909-0204-015,Sypu Lower Case,Te-311,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,252.0,289.8,TERUMO,Active,0,0
-BP0011,Equipment Specific Parts,01-1909-0302-001,Universal Clamp Complete,871504/1,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,372.0,427.8,B.BRAUN,Active,0,1
-BP0011,Equipment Specific Parts,01-1909-0305-002,Drive Unit Complete,Perfusor Compact S,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,1330.0,1529.5,B.BRAUN,Active,0,0
-BP0022,Power Supply Unit (PCB or Module)/ Transfomer,01-1909-0304-005,Sypu A Module(Battery R/Able Power Pack & Board),Perfusor Compact,Unit,Just In Time,Centralized,na,Biomedical,No,1,2,1500.0,1725.0,B.BRAUN,Active,0,0
-BP0001,Batteries/ UPS,01-1909-0701-001,Rechargeable Battery,404,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,80.0,92.0,Akas,Active,0,0
-BP0003,Bulbs/ Lamps,01-2009-0101-001,Bulb FML2TEX-N (For Eye Treadment Chair),Md600u,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,75.0,86.25,OPTION,Active,0,0
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-2202-1301-004,PPM KIT 10K FOR 10.4 GUI,Npb 840,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,900.0,1035.0,NELLCOR,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0401-0101-002,PHYSIO CONTROL LP9B 3 lead Trunk Cable,Lp9b,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,150.0,172.5,PHYSIO CONTROL,Active,0,10
-BP0011,Equipment Specific Parts,01-0401-0101-009,Recorder Assy,Lp9b,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,3100.0,3565.0,PHYSIO CONTROL,Active,0,0
-BP0011,Equipment Specific Parts,01-0401-0101-003,PHYSIO CONTROL LP9B Printer Roller Assy 21330-000656,Lp9b,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,490.0,563.5,PHYSIO CONTROL,Active,0,2
-BP0003,Bulbs/ Lamps,01-0306-0203-007,BULB HITACHI HALOGEN LAMP 12V 20W P/N:705-0840,H-747,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,80.0,92.0,HITACHI,Active,0,3
-BP0001,Batteries/ UPS,01-0203-1201-001,BATTERY OMRON 4.8V 1.6 AH,Hem-907,Unit,Just In Time,Centralized,na,Biomedical,No,0,30,120.0,138.0,Omron,Active,0,18
-BP0003,Bulbs/ Lamps,01-2205-0301-001,Xenon Lamp 300,400 (Vip),Unit,Just In Time,Centralized,na,Biomedical,No,0,10,3000.0,3450.0,Fujinon,Active,0,0
-BP0003,Bulbs/ Lamps,01-1505-0301-001,OL BULB HALOGEN 24V 150W W/O REFLECTOR,Rx 600,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,26.0,29.9,Eschman,Active,0,21
-BP0003,Bulbs/ Lamps,01-1301-0701-001,Bulb Halogen 12V 100W Reflector,S4/Opmics,Unit,Just In Time,Centralized,na,Biomedical,No,0,20,12.0,13.8,CARL ZEISS,Active,0,0
-BP0003,Bulbs/ Lamps,01-1301-0701-003,Mic Bulb Halogen 12V 100W Reflector,S4/Opmics,Unit,Just In Time,Centralized,na,Biomedical,No,0,20,18.0,20.7,CARL ZEISS,Active,0,0
-BP0003,Bulbs/ Lamps,01-1301-0702-001,Mic Lamp Regulation Board,Opmi 6 On S3,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,350.0,402.5,CARL ZEISS,Active,0,0
-BP0003,Bulbs/ Lamps,01-1305-0201-001,Halogen Bulb 6V 30W(Carl Zies),Opm1,Unit,Just In Time,Centralized,na,Biomedical,No,0,8,105.0,120.75,CARL ZEISS,Active,0,2
-BP0011,Equipment Specific Parts,01-1301-0104-002,"OLYMPUS CH-120V,30WSB","Bx40,50,Ch40,Ch30",Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,7,65.0,74.75,OLYMPUS,Active,0,4
-BP0001,Batteries/ UPS,01-0401-0101-001,Battery for physio control Defibrillator LP9B,Lp9b,Unit,Just In Time,Centralized,na,Biomedical,No,0,12,450.0,517.5,PHYSIO CONTROL,Active,0,0
-BP0001,Batteries/ UPS,01-0401-0104-002,Life Pack Nicd Battery,Lp12,Unit,Just In Time,Centralized,na,Biomedical,No,0,4,450.0,517.5,PHYSIO CONTROL,Active,0,0
-BP0001,Batteries/ UPS,01-0401-0104-003,Rechargeable Battery,Lp12,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,1100.0,1265.0,PHYSIO CONTROL,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-0401-0101-010,Main Pcb Assembly,Lp9b,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,5500.0,6325.0,PHYSIO CONTROL,Active,0,0
-BP0001,Batteries/ UPS,01-0401-0502-002,Rechargeable Battery 12V 4.5Ah,Codemaster,Unit,Just In Time,Centralized,na,Biomedical,No,0,2,300.0,345.0,HEWLETT PACKARD,Active,0,0
-BP0001,Batteries/ UPS,01-0109-0401-001,Battery Ups,na,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,145.0,166.75,UNICOM,Active,0,0
-BP0007,Diaphragms/ Pumps,01-2203-0101-012,Diaphragm (Silicon),Iv100b,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,30,50.0,57.5,SECHRIST,Active,0,24
-BP0015,Keyboards/ Keypads/ Remotes,01-0503-0302-003,Keyboard Panel,106,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,450.0,517.5,SUZUKEN,Active,0,0
-BP0011,Equipment Specific Parts,01-0503-0302-007,Thermal Head,106,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,800.0,920.0,SUZUKEN,Active,0,0
-BP0011,Equipment Specific Parts,01-0503-0302-009,Printer Roller Spool,106,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,35.0,40.25,SUZUKEN,Active,0,0
-BP0011,Equipment Specific Parts,01-0901-0101-005,"Pb,Inverter",V850,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,16.0,18.4,ATOM,Active,0,0
-BP0003,Bulbs/ Lamps,01-1202-0301-001,BULB HEINE X.04.88.104 6V BINOCULAR,Oculight Gl,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,255.0,293.25,Iris Medical,Active,0,2
-BP0011,Equipment Specific Parts,01-0803-0101-002,Infant Humidifier Chamber,Mr600/601/602,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,860.0,989.0,Fisher & Paykel,Active,0,0
-BP0011,Equipment Specific Parts,01-0803-0102-021,FISHER & PAYKEL ELECTRICAL ADAPTOR 900MR558,900mr558,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,21,360.0,414.0,Fisher & Paykel,Active,0,3
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0803-0102-002,FISHER&PAYKEL Hose Heater Wire 900MR751,Mr700/730,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,378.0,434.7,Fisher & Paykel,Active,0,8
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0803-0102-005,FISHER & PAYKEL HOSE HEATER WIRE ASSY 900MR510,Mr700/730,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,230.0,264.5,Fisher & Paykel,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0502-0201-029,VALLEYLAB Cable Bipolar Active,Sse 2l,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,6,450.0,517.5,VALLEYLAB,Active,0,3
-BP0004,Cables/ Lead Wires (or any part of it),01-0502-0201-030,Cable Bipolar Forceps,Sse 2l,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,499.0,573.85,VALLEYLAB,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0502-0201-039,VALLEYLAB ESU HANDSEITCHING-SETCH PENCIL E2100,Sse 2l,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,310.0,356.5,VALLEYLAB,Active,0,2
-BP0025,Sensors/ Detectors,01-1603-0501-002,Finger Probe Spo2 Sensor,Poet TE Plus,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,4,580.0,667.0,CRITICARE,Active,0,0
-BP0001,Batteries/ UPS,01-1601-1501-003,Nicked Rechargeable Battery 16Vdc 2.5Ah,Sc404,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,140.0,161.0,Propaq,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-1602-0601-003,Holder Bulb Assy,Biliblanket,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,12,260.0,299.0,OHMEDA,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0401-011,Oxylead Interconnect Cable,3740,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,45.5,52.33,OHMEDA,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0801-001,Spo2 Finger Sensor,S100e,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,204.5,235.18,SIMED,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-0402-007,"Spo2 Probe,Neonate,Stater Kit",Accutor Plus,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,4,1346.0,1547.9,Datascope,Active,0,0
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-1601-0405-001,"Hose Connect, Trio",Trio,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,480.0,552.0,Datascope,Active,0,0
-BP0006,Cuffs,01-1601-0403-005,Cuff Infant,Passport 2lt Ired,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,50,15.0,17.25,Datascope,Active,0,25
-BP0011,Equipment Specific Parts,01-0503-0102-006,NIHON KOHDEN Paper Shaft AAA-20473 (20013),6851k,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,4,50.0,57.5,Nihon Kohden,Active,0,3
-BP0011,Equipment Specific Parts,01-0503-0102-016,NIHON KOHDEN 6851K Strap 38cm,6851k,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,11,3.6,4.14,Nihon Kohden,Active,0,10
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0601-0201-003,Cover For Battery,HS-100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,175.0,201.25,HUNTLEIGH,Active,0,1
-BP0025,Sensors/ Detectors,01-1603-0603-002,NOVAMETRIX SPO2 FINGER SENSOR Y,515c,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,23,620.0,713.0,NOVAMETRIX,Active,0,3
-BP0025,Sensors/ Detectors,01-1603-0603-003,"Spo2 Finger Sensor, 8744",515c,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,10.0,11.5,NOVAMETRIX,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-0601-002,Reusable Oxysnap Finger Sensor,Cosmo 7100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,1520.3,1748.35,NOVAMETRIX,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-0101-001,Spo2 Adult Finger Tranducer,78834,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,350.0,402.5,Hewlett Packard,Active,0,3
-BP0025,Sensors/ Detectors,01-1601-0105-002,Pead Spo 2 Sensor,Virdia Series 50a,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,2,450.0,517.5,Hewlett Packard,Active,0,0
-BP0025,Sensors/ Detectors,01-1601-0106-001,SPO2 Finger Sensor Adult,M2601a,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,900.0,1035.0,Hewlett Packard,Active,0,0
-BP0001,Batteries/ UPS,01-1609-0301-001,Rechargeable Battery 12V 1.2Ah,6201,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,80.0,92.0,BAXTER,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-1909-0101-002,"Upper Casing,Clamp&Sheet",5100,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,671.0,771.65,TOP,Active,0,0
-BP0022,Power Supply Unit (PCB or Module)/ Transfomer,01-1909-0101-003,Power Supply Regulator,5100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,250.0,287.5,TOP,Active,0,0
-BP0002,Blankets/ Mattresses,01-1810-0101-002,RIPPLE MATTRESS INDIVIDUAL CELL,Alphabed,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,30,560.0,644.0,HUNTLEIGH,Active,0,0
-BP0007,Diaphragms/ Pumps,01-1803-0101-003,Diapharm,Alphabed,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,100,205.0,235.75,HUNTLEIGH,Active,0,14
-BP0011,Equipment Specific Parts,01-1803-0101-004,Silencer Bag Assy,Alphabed,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,100,75.0,86.25,HUNTLEIGH,Active,0,7
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-2202-1901-001,"5K PREVENTIVE MAINTENANCE KIT,VELA",Avea,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,6,1305.0,1500.75,Viasys Vela,Active,0,0
-BP0025,Sensors/ Detectors,01-1603-1604-001,Finger Probe Adult 1.5Ft/Adult Reuble Oximeter Sensor,2100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,600.0,690.0,DOLPHIN,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-1604-002,Extension Cable 8Ft(2.4M),2100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,5,570.0,655.5,DOLPHIN,Active,0,0
-BP0001,Batteries/ UPS,01-1603-2101-001,Rechargeable Battery,Paspot Sl,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,260.0,299.0,DATASCOPE,Active,0,0
-BP0001,Batteries/ UPS,01-0203-0601-002,Battery,Accutor Plus,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,300.0,345.0,DATASCOPE,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1604-1601-001,PHILIPS Spo2 Sensor Adapter Cable M1940A,M1205a,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,5,328.0,377.2,VIRDIA,Active,0,2
-BP0001,Batteries/ UPS,01-1609-0102-001,Rechargeable Battery 6V 12Ah,Pc 2tx,Unit,Just In Time,Centralized,na,Biomedical,No,0,40,80.0,92.0,GRASEBY,Active,0,12
-BP0003,Bulbs/ Lamps,01-1620-0100-001,PHOTHOTHERAPY LAMP BULB ULTRAVIOLET UV-AL 100W/13,Spectra 311/350,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,100,290.0,333.5,Daavlin,Active,0,0
-BP0003,Bulbs/ Lamps,01-1620-0100-002,PHOTHOTHERAPY LAMP BULB ULTRAVIOLET UV-B TL 100W/12,Spectra 311/350,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,70,350.0,402.5,Daavlin,Active,0,0
-BP0026,Solenoids/ Valves/ Gauges,01-1803-0102-001,RP VALVE BODY ASSEMBLY,Alphabed Plus,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,80.0,92.0,HUNTLEIGH,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-1803-1201-001,Handle Bracket Set,1010,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,175.0,201.25,AEROCARE,Active,0,0
-BP0011,Equipment Specific Parts,01-1803-1201-002,Compressor,1010,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,600.0,690.0,AEROCARE,Active,0,0
-BP0011,Equipment Specific Parts,01-1803-1401-001,Air Reservoir,App 2000,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,55.0,63.25,Bantex,Active,0,0
-BP0007,Diaphragms/ Pumps,01-1803-1401-002,Pumping Set,App 2000,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,63.6,73.14,Bantex,Active,0,0
-BP0013,Heater Elements,01-1806-0101-001,Element Heating,Chamion,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,340.0,391.0,Haraeus,Active,0,1
-BP0011,Equipment Specific Parts,01-1902-0202-001,Sl 6V 20W Toeimeter,Lm770,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,288.0,331.2,NIDEK,Active,0,0
-BP0003,Bulbs/ Lamps,01-1902-0401-001,Bulb 12 V 30 W,Ns-Iv,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,8,24.0,27.6,Nikon,Active,0,5
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0901-002,Patient Extension Cable 8',2000,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,580.0,667.0,IVY,Active,0,4
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-1302-0101-002,"Pcb,Display",Myomed 432,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,100.0,115.0,JH-ENRAF,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-1302-0101-003,"Pcb,Main",Myomed 432,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,38.0,43.7,JH-ENRAF,Active,0,0
-BP0011,Equipment Specific Parts,01-1401-0102-001,PARI Automizer Upper Section,Inhalierboy,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,4,180.0,207.0,PARI,Active,0,1
-BP0011,Equipment Specific Parts,01-1401-0102-003,Nozzle Complete,Inhalierboy,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,4,280.0,322.0,PARI,Active,0,0
-BP0006,Cuffs,01-0203-0501-005,Cuff Single Tube Child,Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,150,30.0,34.5,Common,Active,0,12
-BP0026,Solenoids/ Valves/ Gauges,01-0804-0101-001,Terumo Vacuum Valve,Acs152,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,1090.0,1253.5,TERUMO,Active,0,0
-BP0027,Switchs/ Knobs/Buttons,01-0203-0301-010,Sheet Switch COLIN BP8800,Bp8800,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,30,450.0,517.5,COLIN,Active,0,5
-BP0001,Batteries/ UPS,01-2400-0101-001,Battery 7.2V,Adaptor,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,80.0,92.0,Seca,Active,0,0
-BP0001,Batteries/ UPS,01-0903-0104-010,IP BATTERY 34508210,Common,Unit,Just In Time,Centralized,na,Biomedical,No,0,7,80.0,92.0,Common,Active,0,0
-BP0003,Bulbs/ Lamps,01-1504-0101-004,BULB KEELER OPTHALMOSCOPE BULB 2.8V,Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,13,105.0,120.75,Common,Active,0,5
-BP0014,Hoses/ Tubings/ Adaptors/ Couplers/ Connectors/ Pipes,01-0903-0202-004,Tube Pressure C/W Rubber,Common,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,145.0,166.75,Common,Active,0,12
-BP0001,Batteries/ UPS,01-0203-0902-003,Battery 6V,Pm 600,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,80.0,92.0,Mindray,Active,0,0
-BP0001,Batteries/ UPS,01-0203-0902-006,BATTERY MINDRAY PM600 LC-R061R3P,Pm 600,Unit,Just In Time,Centralized,na,Biomedical,No,0,60,75.0,86.25,Mindray,Active,0,14
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-0303-0301-001,Case Bottom,M13151a,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,328.0,377.2,AGILENT,Active,0,0
-BP0028,Transducers/ Probes,01-0306-0203-002,Probe Aga,747,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,2132.0,2451.8,HITACHI,Active,0,0
-BP0022,Power Supply Unit (PCB or Module)/ Transfomer,01-0401-0101-006,Power Convertion Board,Lp9b,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,5500.0,6325.0,PHYSIO CONTROL,Active,0,0
-BP0001,Batteries/ UPS,01-0401-0402-001,Rechargeable Battery,Cardio Hid,Unit,Just In Time,Centralized,na,Biomedical,No,0,1,1100.0,1265.0,S&W/Innomed,Active,0,0
-BP0011,Equipment Specific Parts,01-2203-0101-003,Manometer With Pointer,Iv100b,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,498.5,573.28,Sechrist,Active,0,0
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-0101-0101-001,Ppm Kit,Elite 615,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,2850.0,3277.5,ULCO,Active,0,0
-BP0028,Transducers/ Probes,01-0101-0101-034,O2 STAINLESS STEEL OXY PROBE REMOTE O2,Elite 615,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,50,65.0,74.75,ULCO,Active,0,10
-BP0010,Electronic Components,01-0401-0502-006,Patient Relay,Codemaster,Unit,Just In Time,Centralized,na,Biomedical,No,0,3,300.0,345.0,HEWLETT PACKARD,Active,0,0
-BP0024,Printed Circuit Boards (PCB; Other than Power Supply),01-0503-0302-013,Mother Board Unit,106,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,10,38.0,43.7,SUZUKEN,Active,0,0
-BP0001,Batteries/ UPS,01-0503-0801-001,Battery 9.6V 1100mAH w/out connector,Fx2111,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,80.0,92.0,Fukuda,Active,0,0
-BP0001,Batteries/ UPS,01-0609-0000-001,Battery for Entral feeding,Kangaroo 924,Unit,Just In Time,Centralized,na,Biomedical,No,0,60,80.0,92.0,KANGAROO,Active,0,8
-BP0010,Electronic Components,01-0802-0101-025,Relay Solid State,Sps450/550,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,4,40.0,46.0,BAXTER,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-0802-0101-038,Patient Cable,Sps450/550,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,4,276.1,317.52,BAXTER,Active,0,0
-BP0005,Casing/ Covers/ Brackets/ Latches/ Part Holders,01-1601-0402-005,DATASCOPE BEZEL FRONT HIGHT ASSEMBLY 0380-00-0359-04,Accutor Plus,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,3,388.0,446.2,Datascope,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1601-0301-007,Spo2 Adaptor Cable,Athena Nt+,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,6,1800.0,2070.0,S&W,Active,0,0
-BP0012,Filters,01-1907-0201-007,"AMEDA, 7 Shut Off Filter",Com 80221,Unit,Just In Time,Centralized,na,Biomedical,No,0,59,7.0,8.05,"AMEDA, Egnell",Active,0,45
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0601-003,Extension Cable,Cosmo 7100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,670.0,770.5,NOVAMETRIX,Active,0,0
-BP0004,Cables/ Lead Wires (or any part of it),01-1603-0602-003,Connector Cable (Db-9/Oxysnap),Cosmo 7100,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,350.0,402.5,NOVAMETRIX,Active,0,0
-BP0023,PPM/ Service/Maintenance/ Repair Kits,01-2203-0101-006,SECHRIST Ppm Service Kit,Iv100b,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,10.0,11.5,SECHRIST,Active,0,1
-BP0017,Membranes,01-0903-0205-001,Membrane Sheet,Top 5200,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,70.0,80.5,TOP,Active,0,0
-BP0003,Bulbs/ Lamps,01-1301-0201-001,Bulb OSRAM 5001BA15s 6V 10W,Leitz,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,10,24.0,27.6,LEITZ,Active,0,7
-BP0003,Bulbs/ Lamps,01-1505-0201-001,Bulb 24V 40W,Ha58s,Unit,Just In Time,Centralized,na,Biomedical,No,0,20,77.0,88.55,DAI-ICHE,Active,0,0
-BP0003,Bulbs/ Lamps,01-1505-0701-001,Bulb Halogen 50W 24V,Ax 4,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,15,18.0,20.7,ANGENIEUX/OSRAM,Active,0,0
-BP0003,Bulbs/ Lamps,01-1505-0303-001,Bulb 24v 100w,X10df Duo V Fs,Unit,Fast Moving Item,Company Site Office,na,Biomedical,No,1,20,50.0,57.5,Angineuze,Active,0,0
-BP0011,Equipment Specific Parts,01-1601-0103-009,Ic,78353a,Unit,Just In Time,Centralized,na,Biomedical,No,0,10,182.0,209.3,HEWLETT PACKARD,Active,0,1
-BP0011,Equipment Specific Parts,01-0901-0303-018,AIR SHIELD Grommet Access,C300,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,7,120.0,138.0,Air Shields,Active,0,7
-BP0011,Equipment Specific Parts,01-0901-0304-009,AIR SHIELD Iris Sleeve (Pack Of 4),C400 & 450,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,106,18.0,20.7,Air Shields,Active,0,18
-BP0011,Equipment Specific Parts,01-1303-0101-001,Htc Protection Sheild For Hps 101,Chemopharm,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,18.0,20.7,Chemopharm,Active,0,0
-BP0027,Switchs/ Knobs/Buttons,01-1303-0101-002,MEDELA DOUBLE ROCKER SWITCH MADELA,Chemopharm,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,1,70.0,80.5,Chemopharm,Active,0,1
-BP0016,Mechanical Components,01-1303-0202-001,MEDELA SQUARE NUT MADELA,Mls 1200,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,2,18.0,20.7,Milestone,Active,0,1
-BP0020,Paddles/ Wheels/ Castors/Brakes,01-1402-0301-001,CASTOR WHEEL WITH SCREW HEAD 2,Bp8000c,Unit,One Off,Others,Vendor - By Purchase Order,Biomedical,No,0,50,3.5,4.03,Press Mate,Active,0,0
-BP0028,Transducers/ Probes,01-0303-0201-003,CARDIOTOCOGRAPH 1.5Mhz Ultrasound Transducer (Yellow),Sonicaid,Unit,Just In Time,Centralized,na,Biomedical,No,0,5,2398.0,2757.7,Oxford Instrument,Active,0,2
+bp0018,motors micromotors carbon brushes,01-0802-0503-085,flow motor,na,unit,fast moving item,company site office,na,biomedical,yes,1,3,0.0,0.0,common,active,0,0
+bp0025,sensors detectors,01-0101-0101-044,o2 sensor oom202,na,unit,one off,centralized,na,biomedical,yes,1,5,0.0,0.0,common,active,0,0
+bp0005,casing covers brackets latches part holders,01-0802-0504-011,door 22mm bubble cholder 4008sv10,fresenius 4008s ng,unit,just in time,company site office,na,biomedical,no,1,3,0.0,0.0,fresenius,active,0,3
+bp0001,batteries ups,01-0503-0104-001,battery pack fot tec 7731k,na,unit,just in time,centralized,na,biomedical,yes,0,10,0.0,0.0,nihon kohden,active,0,2
+bp0025,sensors detectors,01-1603-1405-001,datex ohmeda spo2 finger sensor trusignal ts-f-d,trusat,unit,fast moving item,company site office,na,biomedical,yes,1,20,0.0,0.0,na,active,0,10
+bp0025,sensors detectors,01-0101-0600-002,flow tranducer ge,na,unit,fast moving item,company site office,na,biomedical,yes,5,10,0.0,0.0,ge,active,0,1
+bp0003,bulbs lamps,01-1902-0301-002,bulb 12v 30w,bc 900,unit,one off,company site office,na,biomedical,yes,1,16,0.0,0.0,haag-streit,active,0,24
+bp0001,batteries ups,01-2300-0201-001,battery aa alkaline,common,unit,fast moving item,company site office,na,biomedical,yes,200,800,0.0,0.0,energizer,active,0,595
+bp0011,equipment specific parts,01-0322-0101-015,label remover,common,unit,one off,company site office,na,biomedical,no,12,24,0.0,0.0,common,active,0,0
+bp0003,bulbs lamps,01-2406-0401-001,bulb 12v 100w 64623 hlx,hlx64625,unit,one off,company site office,na,biomedical,yes,5,10,0.0,0.0,osram,active,3,10
+bp0027,switchs knobsbuttons,01-2406-0101-002,read switch,kcd-10m-7,unit,just in time,company site office,na,biomedical,yes,5,10,0.0,0.0,toshiba,active,0,0
+bp0011,equipment specific parts,01-0322-0101-006,stp foam cleaner,common,unit,one off,company site office,na,biomedical,yes,12,24,0.0,0.0,common,active,0,17
+bp0011,equipment specific parts,01-0322-0200-001,ambersil - label remover,na,unit,just in time,company site office,na,biomedical,yes,12,24,0.0,0.0,na,active,0,13
+bp0014,hoses tubings adaptors couplers connectors pipes,01-2305-0102-001,swive air hose,505,unit,one off,company site office,na,biomedical,yes,0,1,0.0,0.0,na,active,0,0
+bp0018,motors micromotors carbon brushes,01-0802-0502-007,fresenius 4008s motor assy degassing complete,na,unit,just in time,company site office,na,biomedical,yes,1,5,0.0,0.0,fresenius,active,0,1
+bp0003,bulbs lamps,01-2602-0200-018,projection lamp 24v 250w osram,common,unit,one off,company site office,na,biomedical,yes,5,15,0.0,0.0,common,active,0,18
+bp0003,bulbs lamps,01-1301-0601-001,bulb 12v 50w,m650,unit,one off,company site office,na,biomedical,yes,5,10,0.0,0.0,leica,active,0,0
+bp0027,switchs knobsbuttons,01-0802-0502-021,fresenius 4008s float switch complete,na,unit,one off,company site office,na,biomedical,yes,1,3,0.0,0.0,fresenius,active,0,0
+bp0026,solenoids valves gauges,01-0802-0503-035,fresenius 4008s reliief valve completed,na,unit,one off,company site office,na,biomedical,yes,1,5,0.0,0.0,fresenius,active,0,0
+bp0025,sensors detectors,01-1603-1710-003,spo2 reusable sensor pediatric lncs dcip,radical 7,unit,one off,company site office,na,biomedical,yes,2,5,0.0,0.0,masimo,active,0,4
+bp0021,power cords adaptors or any part of it,01-0322-0101-005,common item power cord 3 mtr,common,unit,fast moving item,company site office,na,biomedical,yes,1,50,0.0,0.0,common,active,0,21
+bp0011,equipment specific parts,01-1700-0000-001,equipment specific parts in house,trinias c12f12,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,shimadzu,active,0,5
+bp0014,hoses tubings adaptors couplers connectors pipes,01-1909-0205-002,male female connector,dekamet mk3,unit,fast moving item,company site office,na,biomedical,yes,10,50,0.0,0.0,accoson,active,0,46
+bp0006,cuffs,01-0203-0102-010,x-large cuff adult 1 tb,na,unit,fast moving item,company site office,na,biomedical,yes,10,50,0.0,0.0,critikonvelcro,active,0,23
+bp0012,filters,01-0802-0203-001,diacap ultra df - online filter,7102001,unit,one off,company site office,na,biomedical,yes,10,20,0.0,0.0,bbraun,active,0,10
+bp0003,bulbs lamps,01-1201-0103-005,lamp for laryngoscope,welch allyn,unit,just in time,company site office,na,biomedical,yes,3,10,0.0,0.0,welch allyn,active,0,5
+bp0001,batteries ups,01-1909-0102-005,rechargeable battery 12v 700mah,5200,unit,just in time,centralized,na,biomedical,yes,5,20,0.0,0.0,top,active,0,11
+bp0004,cables lead wires or any part of it,01-0503-0102-012,nihon kohden chest electrolude adult complex,6851k,unit,one off,company site office,na,biomedical,yes,0,100,0.0,0.0,nihon kohden,active,0,16
+bp0003,bulbs lamps,01-1902-0601-001,bulb 6v 20w,sl-d series,unit,fast moving item,company site office,na,biomedical,yes,1,10,0.0,0.0,topcon,active,0,1
+bp0003,bulbs lamps,01-1502-0101-008,bulb welch allyn 03100,welch allyn,unit,fast moving item,company site office,na,biomedical,yes,1,30,0.0,0.0,welch allyn,active,0,2
+bp0003,bulbs lamps,01-1503-0301-001,35v streak lamp 08200,71670,unit,fast moving item,company site office,na,biomedical,yes,1,15,0.0,0.0,welch allyn,active,0,9
+bp0001,batteries ups,01-2206-0101-001,battery servo-i marquet,servo-i,unit,just in time,centralized,na,biomedical,yes,0,20,0.0,0.0,na,active,0,1
+bp0001,batteries ups,01-1604-2602-001,battery lithium ion,na,unit,just in time,centralized,na,biomedical,yes,0,1,0.0,0.0,philips,active,0,4
+bp0004,cables lead wires or any part of it,01-1604-2607-001,transpac iv cable hp philips,ge,unit,just in time,company site office,na,biomedical,yes,1,100,0.0,0.0,philips,active,0,4
+bp0004,cables lead wires or any part of it,01-1604-2603-001,spo2 adult finger clip sensor m1196a,suresigns vsi,unit,just in time,company site office,na,biomedical,yes,2,5,0.0,0.0,philips,active,0,0
+bp0001,batteries ups,01-1909-0902-001,battery 6v 2200 mah,injectomat agilia,unit,one off,company site office,na,biomedical,yes,1,30,0.0,0.0,fresenius,active,0,0
+bp0003,bulbs lamps,01-1203-0201-001,300 watts xenon lamp,na,unit,just in time,company site office,na,biomedical,yes,2,5,0.0,0.0,olympus,active,0,0
+bp0006,cuffs,01-1601-1301-007,cuff sh adult philips,v24 pm,unit,one off,company site office,na,biomedical,yes,0,20,0.0,0.0,agilent,active,0,13
+bp0025,sensors detectors,01-2202-1402-001,oxygen sensor,servo-i,unit,fast moving item,company site office,na,biomedical,yes,1,9,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-0502-0106-001,power cord 5 meter 3 pin,na,unit,just in time,company site office,na,biomedical,yes,0,30,0.0,0.0,erbe,active,0,1
+bp0011,equipment specific parts,01-0909-0200-002,power board,or-1500h,unit,one off,company site office,na,biomedical,yes,5,10,0.0,0.0,na,active,0,2
+bp0004,cables lead wires or any part of it,01-1604-2604-002,cable 5 leadset grabber m1971a,suresigns vm4,unit,fast moving item,company site office,na,biomedical,yes,5,10,0.0,0.0,philips,active,0,1
+bp0011,equipment specific parts,01-1700-0000-002,maintainance spare part in house,na,unit,one off,company site office,na,biomedical,yes,1,50,0.0,0.0,na,active,0,3
+bp0006,cuffs,01-0203-0301-016,cuff connector female,bp8800,unit,just in time,company site office,na,biomedical,yes,5,30,0.0,0.0,colin,active,0,3
+bp0012,filters,01-1805-0101-003,cotton filter-20 inch,na,unit,just in time,company site office,na,biomedical,yes,5,10,0.0,0.0,waterman,active,0,20
+bp0004,cables lead wires or any part of it,01-0203-0902-002,mindray spo2 extension cable sensor 24m 0010-20-42594,pm 600,unit,fast moving item,company site office,na,biomedical,yes,1,10,0.0,0.0,mindray,active,0,23
+bp0025,sensors detectors,01-2202-0302-001,siemens servo 9000 oxygen sensor oom202,sv300,unit,fast moving item,company site office,na,biomedical,yes,1,15,0.0,0.0,siemens,active,0,0
+bp0010,electronic components,01-0322-0101-017,petty cash,common,unit,one off,company site office,na,biomedical,yes,1,36,0.0,0.0,common,active,0,57
+bp0006,cuffs,01-0203-0301-017,cuff connector male,bp8800,unit,just in time,company site office,na,biomedical,yes,5,30,0.0,0.0,colin,active,0,11
+bp0001,batteries ups,01-1909-0101-001,rechargeable battery,top 5100,unit,just in time,company site office,na,biomedical,yes,2,3,0.0,0.0,top,active,0,0
+bp0026,solenoids valves gauges,01-2202-0201-002,vent exhalation valve assy,8400,unit,just in time,company site office,na,biomedical,yes,1,3,0.0,0.0,bird,active,0,0
+bp0026,solenoids valves gauges,01-0802-0503-206,valve spring set bic-4008s v10,fresenius 4008 ng,unit,one off,company site office,na,biomedical,no,5,15,0.0,0.0,fresenius,active,0,8
+bp0005,casing covers brackets latches part holders,01-0903-0202-016,battery cover assembly top 3300,top 3300,unit,just in time,company site office,na,biomedical,yes,3,6,0.0,0.0,top,active,0,4
+bp0025,sensors detectors,01-2202-0000-001,oxygen sensor,7200,unit,fast moving item,company site office,na,biomedical,yes,1,3,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-0903-0202-001,drop sensor top 3300 89t t6330522,top 3300,unit,fast moving item,company site office,na,biomedical,yes,2,5,0.0,0.0,top,active,0,0
+bp0011,equipment specific parts,01-0803-0105-003,900mr858 electrical adaptor,mr850,unit,just in time,company site office,na,biomedical,yes,3,10,0.0,0.0,fisher paykel,active,0,2
+bp0026,solenoids valves gauges,01-0802-0503-010,solenoid valve chamber,na,unit,one off,company site office,na,biomedical,yes,1,2,0.0,0.0,fresenius,active,0,8
+bp0004,cables lead wires or any part of it,01-1604-2601-002,ecg 3 lead trunk cable,intellivue mp40,unit,one off,company site office,na,biomedical,yes,5,10,0.0,0.0,philips,active,0,10
+bp0025,sensors detectors,01-2202-1103-004,anasthesia,common,unit,fast moving item,company site office,na,biomedical,yes,5,10,0.0,0.0,common,active,0,13
+bp0004,cables lead wires or any part of it,01-1604-2604-001,cable 5 lead ecg trunk m1668a,suresigns vm4,unit,fast moving item,company site office,na,biomedical,yes,5,10,0.0,0.0,philips,active,0,1
+bp0025,sensors detectors,01-0101-0101-045,oxygen sensor oom102-1,elite 615,unit,just in time,company site office,na,biomedical,yes,3,10,0.0,0.0,ulco,active,6,0
+bp0001,batteries ups,01-0203-0909-001,rechargeable battery 111v mindray imec8,mindray imec8,unit,one off,company site office,na,biomedical,no,2,5,0.0,0.0,mindray,active,0,2
+bp0012,filters,01-0802-0503-001,diasafe plus filter,4008s,unit,just in time,company site office,na,biomedical,no,1,60,0.0,0.0,fresenius,active,0,0
+bp0023,ppm servicemaintenance repair kits,01-0802-0503-014,fresenius 4008s ppm kit yearly,4008s,unit,just in time,company site office,na,biomedical,no,1,35,0.0,0.0,fresenius,active,0,0
+bp0003,bulbs lamps,01-1505-0302-001,bulb 24 v 150 w osram,osram,unit,fast moving item,company site office,na,biomedical,no,6,20,0.0,0.0,osram,active,0,0
+bp0006,cuffs,01-2002-1001-003,cuff cylindrical 34 ats,common,unit,one off,company site office,na,biomedical,no,1,2,0.0,0.0,common,active,0,0
+bp0025,sensors detectors,01-2203-0601-002,sipap machine oxygen sensor fabian oom204,fabian,unit,fast moving item,company site office,na,biomedical,no,1,12,0.0,0.0,acutronic,active,0,0
+bp0004,cables lead wires or any part of it,01-0503-0501-002,schiller 10 lead ecg cable banana type,cardiovit at-1,unit,just in time,company site office,na,biomedical,no,1,30,0.0,0.0,schiller,active,0,0
+bp0003,bulbs lamps,01-2404-0101-003,bulb 12v 100w 64627,polydoros,unit,one off,company site office,na,biomedical,no,3,10,0.0,0.0,siemens,active,0,9
+bp0011,equipment specific parts,01-1619-0200-004,mms module,intellivue mp70,unit,fast moving item,company site office,na,biomedical,no,1,2,0.0,0.0,na,active,0,3
+bp0001,batteries ups,01-0903-0103-005,battery b braun infusomat,infusomat,unit,one off,company site office,na,biomedical,no,3,5,0.0,0.0,bbraun,active,0,0
+bp0025,sensors detectors,01-1603-0102-002,spo2 sensor adult original ds100a,n-190,unit,fast moving item,company site office,na,biomedical,no,8,20,0.0,0.0,nellcor,active,0,6
+bp0024,printed circuit boards pcb other than power supply,01-0503-1103-001,module montara am-12,eli 280,unit,just in time,company site office,na,biomedical,no,2,5,0.0,0.0,na,active,0,0
+bp0028,transducers probes,01-0303-0102-001,ultrasound tranducer,m1353a,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,hewlett packard,active,0,2
+bp0004,cables lead wires or any part of it,01-1601-1204-006,ecg trunk cable propaq lt 3 lead,propaq lt,unit,one off,company site office,na,biomedical,no,3,5,0.0,0.0,welch allyn,active,0,4
+bp0004,cables lead wires or any part of it,01-0102-0104-028,extension cable trusignal ge with connector,aestiva 57100,unit,one off,company site office,na,biomedical,no,2,10,0.0,0.0,datex ohmeda,active,0,3
+bp0026,solenoids valves gauges,01-2202-0801-006,release valve diaphragm,ref-vent 100-v,unit,one off,company site office,na,biomedical,no,3,15,0.0,0.0,ulco,active,0,15
+bp0025,sensors detectors,01-2203-0601-003,oxygen cell oom102,fabian,unit,fast moving item,company site office,na,biomedical,no,5,10,0.0,0.0,acutronic,active,0,0
+bp0003,bulbs lamps,01-1502-0206-002,led bulb ophthalmoscope,na,unit,fast moving item,company site office,na,biomedical,no,2,5,0.0,0.0,keeler,active,0,4
+bp0019,o-rings belts seals gaskets washers,01-0207-0101-005,yellow belt,lactina electric plus,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,na,active,0,2
+bp0004,cables lead wires or any part of it,01-1601-0103-011,philips 5 lead trunk cable ecg m1530a,78353a,unit,fast moving item,company site office,na,biomedical,no,5,15,0.0,0.0,hewlett packard,active,0,4
+bp0025,sensors detectors,01-1601-1301-002,spo2 finger sensor m1191bl,v24,unit,fast moving item,company site office,na,biomedical,no,10,30,0.0,0.0,agilent,active,0,0
+bp0003,bulbs lamps,01-1201-0201-001,bulb laryngoscope adult penlon 55091,penlon,unit,fast moving item,company site office,na,biomedical,no,1,25,0.0,0.0,penlon,active,0,17
+bp0011,equipment specific parts,01-0909-0200-001,keypad oralix,common,unit,just in time,company site office,na,biomedical,no,5,10,0.0,0.0,common,active,0,1
+bp0028,transducers probes,01-0303-0201-001,2mhz tranducer blue,sonicaid,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,oxford instrument,active,0,1
+bp0011,equipment specific parts,01-2202-0404-001,water trap,na,unit,one off,company site office,na,biomedical,no,0,10,0.0,0.0,draeger,active,0,10
+bp0002,blankets mattresses,01-1803-0101-001,huntlegly ripple mattress,alphabed,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,huntleigh,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-1710-012,spo2 finger sensor nihon kohden,pvm-2701,unit,just in time,company site office,na,biomedical,no,0,10,0.0,0.0,nihon kohden,active,0,7
+bp0003,bulbs lamps,01-1301-0702-002,bulb osram xbor 300w60c,na,unit,one off,company site office,na,biomedical,no,1,2,0.0,0.0,karl storz,active,0,2
+bp0004,cables lead wires or any part of it,01-0503-1102-002,ecg usb cable,eli 230,unit,just in time,company site office,na,biomedical,no,0,5,0.0,0.0,mortara,active,0,2
+bp0011,equipment specific parts,01-1502-0207-001,led bulb 35v opthalmoscope,keeler professional,unit,just in time,company site office,na,biomedical,no,5,10,0.0,0.0,keeler,active,0,1
+bp0025,sensors detectors,01-1603-2701-001,spo2 finger sensor adult trusat,trusat,unit,just in time,company site office,na,biomedical,no,0,5,0.0,0.0,ge,active,0,1
+bp0014,hoses tubings adaptors couplers connectors pipes,01-1803-1800-004,matress side 9mm connecter,alpha active 3,unit,just in time,company site office,na,biomedical,no,0,25,0.0,0.0,na,active,0,3
+bp0013,heater elements,01-2305-0101-003,heater 230-240vac 5060hz,750,unit,one off,company site office,na,biomedical,no,0,15,0.0,0.0,na,active,0,0
+bp0001,batteries ups,01-2003-0101-002,battery cr-13n,na,unit,one off,company site office,na,biomedical,no,0,20,0.0,0.0,na,active,0,2
+bp0004,cables lead wires or any part of it,01-1604-1809-001,spo2 extension cable pn0010-20-42710 or 562a,mindray imec8,unit,just in time,company site office,na,biomedical,no,1,15,0.0,0.0,na,active,0,0
+bp0028,transducers probes,01-0303-0201-002,cardiotocograph toco ultrasound tranducer pink,common,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,common,active,0,3
+bp0025,sensors detectors,01-2202-1701-001,oxygen sensor,e360,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,newport,active,0,12
+bp0011,equipment specific parts,01-2202-1402-003,expiratory cassete,servo-i,unit,just in time,company site office,na,biomedical,no,2,5,0.0,0.0,na,active,0,0
+bp0003,bulbs lamps,01-1505-0404-001,socket bulb blue 130 maquet ot light,na,unit,one off,company site office,na,biomedical,no,0,10,0.0,0.0,na,active,0,7
+bp0025,sensors detectors,01-0102-0102-003,datex ohmeda aestiva 5 02 cell 6050-0004-110,aestiva 3000,unit,fast moving item,company site office,na,biomedical,yes,1,15,0.0,0.0,na,active,6,3
+bp0004,cables lead wires or any part of it,01-0503-0102-021,nihon kohden fast clip ecg electrode,6851k,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,nihon kohden,active,0,6
+bp0003,bulbs lamps,01-1505-0102-001,bulb maquet blue 228v 90w,na,unit,just in time,company site office,na,biomedical,no,10,50,0.0,0.0,hanaulux,active,0,0
+bp0025,sensors detectors,01-1603-2601-001,spo finger sensor mindray adult 512f,na,unit,just in time,others,vendor by purchase order,biomedical,no,5,15,0.0,0.0,mindray,active,0,0
+bp0011,equipment specific parts,01-0909-0200-003,drop sensorbrandoralix modelor-1500h,or-1500h,unit,just in time,company site office,na,biomedical,no,1,10,0.0,0.0,na,active,0,8
+bp0004,cables lead wires or any part of it,01-1603-1706-001,extension cable rc-12,rainbow radocare,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,masimo,active,0,0
+bp0022,power supply unit pcb or module transfomer,01-2406-0201-032,chargermodule assy,amx-4,unit,one off,company site office,na,biomedical,no,1,2,0.0,0.0,ge,active,0,0
+bp0007,diaphragms pumps,01-0802-0502-004,ultrafiltration pump,4008b,unit,one off,company site office,na,biomedical,no,0,2,0.0,0.0,fresenius,active,0,0
+bp0006,cuffs,01-2002-0101-003,cuff cylindrical 34 ats,ats 15002000,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,zimmer,active,0,0
+bp0006,cuffs,01-2002-0101-002,cuff cylindrical 24 ats,ats 15002000,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,zimmer,active,0,2
+bp0004,cables lead wires or any part of it,01-1601-1705-001,6 lead wire for telemetri transmitter for ge apex pro part no421930-001,apex pro,unit,just in time,company site office,na,biomedical,no,0,20,0.0,0.0,ge,active,0,3
+bp0025,sensors detectors,01-0803-0105-007,temperature probe 900mr860,na,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,fisher paykel,active,0,4
+bp0001,batteries ups,01-0903-0303-005,rechargeable battery te-112,te-112,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,terumo,active,0,4
+bp0004,cables lead wires or any part of it,01-1603-1708-002,extension cable pc-8,radical,unit,just in time,company site office,na,biomedical,no,0,10,0.0,0.0,masimo,active,0,5
+bp0001,batteries ups,01-0401-1003-001,battery li-ion 148v 66ah 98wh for heartstart xl,heartstart xl,unit,just in time,company site office,na,biomedical,no,0,2,0.0,0.0,philips,active,0,0
+bp0012,filters,01-1805-0101-004,black carbon filter,waterman 11,unit,one off,company site office,na,biomedical,no,0,10,0.0,0.0,waterman,active,0,1
+bp0012,filters,01-1805-0101-002,cotton filter-10 inch,waterman 11,unit,one off,company site office,na,biomedical,no,0,10,0.0,0.0,waterman,active,0,9
+bp0011,equipment specific parts,01-0903-0207-002,plunger clamp assy,top 5500,unit,one off,company site office,na,biomedical,no,0,20,0.0,0.0,top,active,0,2
+bp0025,sensors detectors,01-1603-2601-002,extension finger sensor mindray pm-60 db9,na,unit,just in time,company site office,na,biomedical,no,1,5,0.0,0.0,mindray,active,0,2
+bp0001,batteries ups,01-0203-0903-001,battery mindray duo,vs-800,unit,just in time,company site office,na,biomedical,no,1,15,0.0,0.0,mindray,active,0,0
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0803-0107-001,hose heater wire 900mr751,mr 850aeu,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,fisher paykel,active,0,3
+bp0004,cables lead wires or any part of it,01-0401-0201-012,3 lead wire,cardiolife tec-7100k,unit,just in time,company site office,na,biomedical,no,0,10,0.0,0.0,nihon kohden,active,0,5
+bp0001,batteries ups,01-0903-0504-001,battery smart pack,asena gs,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,alaris,active,0,15
+bp0020,paddles wheels castorsbrakes,01-0401-0206-001,external paddle for tec-7621k,cardiolife tec-7621k,unit,one off,company site office,na,biomedical,no,0,10,0.0,0.0,nihon kohden,active,0,3
+bp0025,sensors detectors,01-0903-0303-001,drop sensor terumo te-112,te-112,unit,fast moving item,company site office,na,biomedical,no,3,10,0.0,0.0,terumo,active,0,4
+bp0020,paddles wheels castorsbrakes,01-0802-0503-096,castor,4008s,unit,one off,company site office,na,biomedical,no,0,60,0.0,0.0,fresenius,active,0,0
+bp0001,batteries ups,01-1909-0304-001,sypu battery 12v 700mah36v-600mah,perfusor compact,unit,just in time,centralized,na,biomedical,no,5,40,0.0,0.0,bbraun,active,0,14
+bp0004,cables lead wires or any part of it,01-1604-2700-004,spo2 nellcor interm cable,na,unit,just in time,company site office,na,biomedical,no,0,5,0.0,0.0,draeger,active,0,1
+bp0025,sensors detectors,01-0901-0104-001,skin temp probe cm-6450y,v-2100g,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,atom,active,0,2
+bp0028,transducers probes,01-0303-0701-002,ultrasound tranducer,fm 200,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,philips,active,0,2
+bp0003,bulbs lamps,01-0403-0401-010,bulb 15v 150w,na,unit,one off,company site office,na,biomedical,no,0,15,0.0,0.0,siemens,active,0,1
+bp0026,solenoids valves gauges,01-1903-0101-002,bp set manual rubber ball with control valve,accoson,unit,fast moving item,company site office,na,biomedical,no,1,100,0.0,0.0,accoson,active,0,6
+bp0025,sensors detectors,01-2202-1701-003,exhalation flow sensor mt for e360,e360,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,newport,active,0,2
+bp0013,heater elements,01-0803-0105-009,heater wire adaptor dual 900mr805 humidifier mr850,na,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,fisher paykel,active,0,1
+bp0012,filters,01-0901-0101-002,filter atom,v850,unit,just in time,company site office,na,biomedical,no,10,30,0.0,0.0,atom,active,0,0
+bp0010,electronic components,01-2401-0101-005,fuse,kxo-50f,unit,fast moving item,company site office,na,biomedical,no,10,50,0.0,0.0,toshiba,active,0,498
+bp0004,cables lead wires or any part of it,01-0503-1101-001,ecg 10 lead mortara,eli 250,unit,fast moving item,company site office,na,biomedical,no,1,2,0.0,0.0,mortara,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0503-006,5-lead trunk cable,s5 ccm,unit,just in time,company site office,na,biomedical,no,0,5,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-2202-1103-001,oxygen sensor hamilton,hamilton t1,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,na,active,0,6
+bp0011,equipment specific parts,01-2305-0101-004,user interface assembly,750,unit,one off,company site office,na,biomedical,no,0,15,0.0,0.0,na,active,0,2
+bp0014,hoses tubings adaptors couplers connectors pipes,01-2305-0101-002,swivel air hose with sensor,750,unit,one off,company site office,na,biomedical,no,0,15,0.0,0.0,na,active,0,4
+bp0019,o-rings belts seals gaskets washers,01-0207-0101-003,green belt,lactina electric plus,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,na,active,0,3
+bp0001,batteries ups,01-0209-0000-002,battery doppler nicolet,imexdop ct,unit,one off,company site office,na,biomedical,no,0,15,0.0,0.0,na,active,0,15
+bp0012,filters,01-1812-0401-001,carbon cartrid filter 10,na,unit,just in time,company site office,na,biomedical,no,0,20,0.0,0.0,na,active,0,2
+bp0012,filters,01-1812-0402-001,cartridge filter imicon 10,na,unit,just in time,company site office,na,biomedical,no,5,20,0.0,0.0,na,active,0,18
+bp0005,casing covers brackets latches part holders,01-0903-0503-001,cover syringe pump,ivac pcam,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,na,active,0,5
+bp0025,sensors detectors,01-1604-2606-001,spo2 extension sensor,intellivue mp20,unit,just in time,company site office,na,biomedical,no,0,15,0.0,0.0,philips,active,0,10
+bp0003,bulbs lamps,01-1301-1001-001,halogen bulb 6v 30w philips,na,unit,just in time,company site office,na,biomedical,no,5,10,0.0,0.0,philips,active,0,3
+bp0001,batteries ups,01-1603-2601-003,rechargeable batttery,na,unit,just in time,company site office,na,biomedical,no,5,10,0.0,0.0,mindray,active,0,1
+bp0004,cables lead wires or any part of it,01-2203-0403-001,flow sensor conector cable 8416600,babylog vn500,unit,just in time,company site office,na,biomedical,no,2,5,0.0,0.0,draeger,active,0,0
+bp0003,bulbs lamps,01-1912-0201-002,halogen bulb derung 24v 75w,hs-100,unit,just in time,company site office,na,biomedical,no,5,20,0.0,0.0,na,active,0,11
+bp0011,equipment specific parts,01-0909-0200-004,battery oralix,or-1500h,unit,fast moving item,company site office,na,biomedical,no,5,10,0.0,0.0,na,active,0,14
+bp0011,equipment specific parts,01-1301-0109-001,bulb mercury short arc hbo 1002,na,unit,just in time,company site office,na,biomedical,no,0,30,0.0,0.0,olympus,active,0,6
+bp0013,heater elements,01-0803-0105-002,900mr754 heater wire,mr850,unit,one off,company site office,na,biomedical,no,0,5,0.0,0.0,fisher paykel,active,0,0
+bp0013,heater elements,01-0803-0105-012,heater wire adaptor 900mr559,na,unit,one off,company site office,na,biomedical,no,0,10,0.0,0.0,fisher paykel,active,0,10
+bp0011,equipment specific parts,01-1201-0101-006,lamb cartridge assy 6 series 608125-501,6-series,unit,one off,company site office,na,biomedical,no,0,10,0.0,0.0,welch allyn,active,0,0
+bp0001,batteries ups,01-1502-0206-001,lithium ion battery 36vred,keeler profesional,unit,just in time,company site office,na,biomedical,no,1,5,0.0,0.0,keeler,active,0,0
+bp0003,bulbs lamps,01-0306-0303-001,halogen lamp,na,unit,just in time,company site office,na,biomedical,no,2,5,0.0,0.0,na,active,0,3
+bp0001,batteries ups,01-0903-0207-003,battery pack bp55,top 5500,unit,one off,company site office,na,biomedical,no,1,15,0.0,0.0,top,active,0,11
+bp0008,displays backlights panels,01-1601-1001-009,lcd monitor,solar 8000,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,na,active,0,3
+bp0004,cables lead wires or any part of it,01-0503-0102-024,lead cable ecg,na,unit,just in time,company site office,na,biomedical,no,1,15,0.0,0.0,nihon kohden,active,0,8
+bp0004,cables lead wires or any part of it,01-1604-2102-001,nibp interconnect cable,intellivue mp60,unit,just in time,company site office,na,biomedical,no,1,10,0.0,0.0,philips,active,0,13
+bp0001,batteries ups,01-1909-0205-010,battery 96v 15ah,te-331,unit,one off,company site office,na,biomedical,no,1,15,0.0,0.0,terumo,active,0,3
+bp0006,cuffs,01-1601-1200-003,cuff adult durable,propaq cs 242,unit,just in time,company site office,na,biomedical,no,2,20,0.0,0.0,welch allyn,active,0,4
+bp0013,heater elements,01-0901-0601-001,heater elements,pm78,unit,just in time,company site office,na,biomedical,no,1,100,0.0,0.0,na,active,0,1
+bp0012,filters,01-2202-0902-002,inlet filter pack of 6 pcs,bipap vision,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,respironics,active,0,21
+bp0004,cables lead wires or any part of it,01-1601-0501-007,ecg 5 lead,as3,unit,fast moving item,company site office,na,biomedical,no,1,2,0.0,0.0,na,active,0,6
+bp0001,batteries ups,01-2202-0402-002,rechargeable battery for draeger evita 4 valve regulated lead acid 12v 34ah lc-r123r4pg,evita 4,unit,one off,company site office,na,biomedical,no,4,20,0.0,0.0,draeger,active,0,2
+bp0004,cables lead wires or any part of it,01-0503-0102-023,3 lead ecg cable,6851k,unit,just in time,company site office,na,biomedical,no,1,10,0.0,0.0,nihon kohden,active,0,1
+bp0001,batteries ups,01-1603-0901-005,rechargeable battery 12v 23ah,2000,unit,fast moving item,company site office,na,biomedical,no,5,10,0.0,0.0,ivy,active,0,12
+bp0013,heater elements,01-0324-0000-002,high temperature filament,na,unit,just in time,company site office,na,biomedical,no,10,20,0.0,0.0,na,active,0,5
+bp0004,cables lead wires or any part of it,01-1604-2602-005,battery li-ion 24ah2664 wh,na,unit,fast moving item,company site office,na,biomedical,no,2,10,0.0,0.0,philips,active,0,0
+bp0011,equipment specific parts,01-0803-0102-020,fisher paykel electrical adaptor 900mr858,mr700730,unit,fast moving item,company site office,na,biomedical,no,5,100,0.0,0.0,fisher paykel,active,0,8
+bp0012,filters,01-1813-0000-002,cartridge filter big blue 20,na,unit,fast moving item,company site office,na,biomedical,no,5,15,0.0,0.0,fresenius,active,0,9
+bp0001,batteries ups,01-1601-1101-001,battery pack 84v 80 ah ge dash 2500,dash 2500,unit,just in time,company site office,na,biomedical,no,5,10,0.0,0.0,na,active,0,3
+bp0025,sensors detectors,01-1601-0703-001,durasensor adult finger clip sensor,sc7000,unit,just in time,company site office,na,biomedical,no,5,10,0.0,0.0,siemens,active,0,1
+bp0003,bulbs lamps,01-0605-0103-001,slit lamp bulb tapcon halogen,na,unit,fast moving item,company site office,na,biomedical,no,5,10,0.0,0.0,topcon,active,0,12
+bp0012,filters,01-1813-0001-001,bacteria filter 10,mx-11,unit,just in time,company site office,na,biomedical,no,5,15,0.0,0.0,fresenius,active,0,11
+bp0012,filters,01-1813-0001-002,cartridge filter imicon 20,mx-11,unit,just in time,company site office,na,biomedical,no,5,15,0.0,0.0,fresenius,active,0,0
+bp0025,sensors detectors,01-0803-0105-008,temperature probe 900mr869,na,unit,just in time,company site office,na,biomedical,no,5,10,0.0,0.0,fisher paykel,active,0,2
+bp0004,cables lead wires or any part of it,01-0503-0303-005,10 lead ecg cable kenz 108,kenz 108,unit,just in time,company site office,na,biomedical,no,5,15,0.0,0.0,suzuken,active,0,12
+bp0025,sensors detectors,01-0803-0102-003,fisherpaykel temperature probe 900mr560,mr700730,unit,fast moving item,company site office,na,biomedical,no,1,16,0.0,0.0,fisher paykel,active,0,10
+bp0025,sensors detectors,01-0803-0102-019,fisherpaykel temperature probe 900mr860 for 850,mr700730,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,fisher paykel,active,0,0
+bp0028,transducers probes,01-0802-0503-015,fresenius 4008s tmp transducer complete,4008s,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,fresenius,active,0,2
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0802-0503-018,hose red,4008s,unit,fast moving item,company site office,na,biomedical,no,1,40,0.0,0.0,fresenius,active,0,0
+bp0005,casing covers brackets latches part holders,01-0802-0503-025,plunger holder 20ml,4008s,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,fresenius,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-2406-0201-030,rotor board ge amx4,amx-4,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,ge,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-2406-0201-041,fil kv control board ge amx4,amx-4,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,ge,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-2406-0201-043,cpu board ge amx4,ge amx-4,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,ge,active,0,1
+bp0001,batteries ups,01-2406-0201-045,battery upgrade kit,ge amx-4,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,ge,active,0,1
+bp0004,cables lead wires or any part of it,01-0503-0301-003,patient cable,103,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,suzuken,active,0,0
+bp0004,cables lead wires or any part of it,01-0503-0302-002,kenz 106 10 lead ecg cable,106,unit,fast moving item,company site office,na,biomedical,no,1,14,0.0,0.0,suzuken,active,0,7
+bp0028,transducers probes,01-0303-0102-002,toco tranducer,m1353a,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,hewlett packard,active,0,3
+bp0028,transducers probes,01-0303-0701-003,toco avalon fem20 philips,fm 200,unit,just in time,centralized,na,biomedical,no,0,2,0.0,0.0,philips,active,0,0
+bp0021,power cords adaptors or any part of it,01-0502-0102-008,plug top 3 pin 13amp,common,unit,fast moving item,company site office,na,biomedical,no,10,300,0.0,0.0,common,active,0,6
+bp0014,hoses tubings adaptors couplers connectors pipes,01-1903-0101-014,male connector,accoson,unit,fast moving item,company site office,na,biomedical,no,1,150,0.0,0.0,accoson,active,0,3
+bp0014,hoses tubings adaptors couplers connectors pipes,01-1903-0101-015,female connector,accoson,unit,fast moving item,company site office,na,biomedical,no,1,150,0.0,0.0,accoson,active,0,0
+bp0012,filters,01-1907-0101-025,clement filter,suc 84100,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,clements,active,0,9
+bp0012,filters,01-1907-0502-001,madela filter bacterial,046-1326,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,madela,active,0,4
+bp0003,bulbs lamps,01-1902-0101-001,bulb12v42a 50w,l0185,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,inami,active,0,0
+bp0003,bulbs lamps,01-1902-0101-002,bulb 6v45a,inami,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,inami,active,0,1
+bp0003,bulbs lamps,01-1902-0201-001,bulb 6v 45 a,sl 400,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,nidek,active,0,0
+bp0021,power cords adaptors or any part of it,01-2300-0201-008,power cord 18m,commongeneral,unit,fast moving item,company site office,na,biomedical,no,1,150,0.0,0.0,volex,active,0,0
+bp0006,cuffs,01-0203-0102-003,infant cuff 2 tb,9300xllocal,unit,fast moving item,company site office,na,biomedical,no,1,25,0.0,0.0,critikonvelcro,active,0,37
+bp0006,cuffs,01-0203-0102-009,infant cuff 1 tb,9300xllocal,unit,fast moving item,company site office,na,biomedical,no,1,120,0.0,0.0,critikonvelcro,active,0,45
+bp0006,cuffs,01-0203-0102-011,x-large cuff adult 2tb,9300xllocal,unit,fast moving item,company site office,na,biomedical,no,1,100,0.0,0.0,critikonvelcro,active,0,32
+bp0006,cuffs,01-0203-0101-003,cuff large adult 1 tb,8100local,unit,fast moving item,company site office,na,biomedical,no,1,30,0.0,0.0,critikonvelcro,active,0,50
+bp0006,cuffs,01-0203-0301-018,cuff adult 1 tb,bp8800local,unit,fast moving item,company site office,na,biomedical,no,10,300,0.0,0.0,colinvelcro,active,0,4
+bp0006,cuffs,01-0203-0301-002,cuff adult large 2 tb,bp8800local,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,colinvelcro,active,0,0
+bp0006,cuffs,01-0203-0301-003,cuff adult 2 tb,bp8800local,unit,fast moving item,company site office,na,biomedical,no,20,500,0.0,0.0,colinvelcro,active,0,23
+bp0006,cuffs,01-0203-0301-004,cuff child 2 tb,bp8800local,unit,fast moving item,company site office,na,biomedical,no,1,30,0.0,0.0,colinvelcro,active,0,36
+bp0008,displays backlights panels,01-0903-0201-010,top 3300 front panel assembly t63305165 ,top 3100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,top,active,0,0
+bp0003,bulbs lamps,01-1902-0302-001,bulb slit lamp 6v 45a wcenter haag streit bm900,bm900,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,haag-streit,active,0,0
+bp0021,power cords adaptors or any part of it,01-1903-0701-001,power adaptor,hem-907,unit,one off,others,vendor - by purchase order,biomedical,no,0,7,0.0,0.0,omron,active,0,0
+bp0021,power cords adaptors or any part of it,01-0203-1201-002,power daptor hem 907 omron,hem-907,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,omron,active,0,2
+bp0025,sensors detectors,01-2202-0401-006,drager babylog 8000 oxygen cell 6850645 gold packing oem oom201 ,fabius gs,unit,fast moving item,company site office,na,biomedical,yes,1,10,0.0,0.0,draeger,active,6,0
+bp0025,sensors detectors,01-2203-0401-008,oxygen sensor capsule,babylog 8000,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,draeger,active,0,0
+bp0025,sensors detectors,01-2202-1401-001,oxygen sensor,servo 300,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,marquet,active,0,0
+bp0025,sensors detectors,01-1601-1000-002,marquette extension spo2 sensor,solar 8000,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,marquet,active,0,3
+bp0025,sensors detectors,01-2202-1901-002,extenal medical oxygen sensor max-250e,avea,unit,fast moving item,company site office,na,biomedical,yes,1,15,0.0,0.0,viasys vela,active,6,4
+bp0001,batteries ups,01-1603-0103-001,rechargeable battery 6v,n-195,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,nellcor,active,0,0
+bp0001,batteries ups,01-1603-0106-004,rechargeable battery 6v,nbp 290,unit,just in time,centralized,na,biomedical,no,0,30,0.0,0.0,nellcor,active,0,0
+bp0025,sensors detectors,01-1603-0901-001,masimo spo2 finger sensor adult lnop dci,2000,unit,fast moving item,company site office,na,biomedical,no,1,30,0.0,0.0,ivy,active,0,0
+bp0025,sensors detectors,01-1603-0901-006,spo2 finger sensor child masimo,2000,unit,fast moving item,company site office,na,biomedical,no,1,12,0.0,0.0,ivy,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-1000-001,marquette spo2 adaptor cable hellige,solar 8000,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,marquet,active,0,3
+bp0004,cables lead wires or any part of it,01-1603-1705-008,masimo extensin cable m-lncs-10,radical,unit,fast moving item,company site office,na,biomedical,no,1,28,0.0,0.0,masimo,active,0,3
+bp0003,bulbs lamps,01-1201-0201-002,bulb penlon 55092,penlon,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,penlon,active,0,6
+bp0011,equipment specific parts,01-1302-0101-004,pot meter,myomed 432,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,jh-enraf,active,0,0
+bp0011,equipment specific parts,01-1302-0101-005,strap250x3cm,myomed 432,unit,one off,others,vendor - by purchase order,biomedical,no,0,7,0.0,0.0,jh-enraf,active,0,0
+bp0003,bulbs lamps,01-1602-0101-001,madela lamp phototherapy 18w71,na,unit,fast moving item,company site office,na,biomedical,no,10,500,0.0,0.0,osram,active,0,47
+bp0003,bulbs lamps,01-1504-0101-006,bulb killer vista 28v 6 1011-p-7042,vista,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,keeler,active,0,1
+bp0003,bulbs lamps,01-1504-0101-003,bulb 25v,vista,unit,fast moving item,company site office,na,biomedical,no,1,4,0.0,0.0,keeler,active,0,0
+bp0018,motors micromotors carbon brushes,01-0802-0502-005,fresenius 4008s stepper motor,4008b,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,fresenius,active,0,0
+bp0004,cables lead wires or any part of it,01-0601-0201-002,retractile cable,hs-100,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,huntleigh,active,0,0
+bp0007,diaphragms pumps,01-0802-0502-008,fresenius 4008s concentrate pump assy complete,4008b,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,fresenius,active,0,0
+bp0007,diaphragms pumps,01-0802-0501-004,fresenius 4008s gear pump head,a2008d,unit,fast moving item,company site office,na,biomedical,no,1,4,0.0,0.0,fresenius,active,0,1
+bp0001,batteries ups,01-0503-0302-001,rechargeable battery 46v 700mah,106,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,suzuken,active,0,0
+bp0001,batteries ups,01-0503-0303-001,suzukenz 108 rechargeable battery 12v 1200mah,108,unit,just in time,centralized,na,biomedical,no,0,11,0.0,0.0,suzuken,active,0,10
+bp0021,power cords adaptors or any part of it,01-0502-0102-003,3 pin plug adaptor,icc300,unit,one off,others,vendor - by purchase order,biomedical,no,0,100,0.0,0.0,erbe,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0601-001,ecg cable,lifescope,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,nihon kohden,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0103-012,philips lead 5 lead ecg cable m1633a,78353a,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,hewlett packard,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0106-002,adaptor cable 12pin to 9pin,m2601a,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,hewlett packard,active,0,0
+bp0004,cables lead wires or any part of it,01-0401-0201-002,patient cable,cardiolife tec-7100k,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,nihon kohden,active,0,0
+bp0004,cables lead wires or any part of it,01-0503-0102-011,chest electrode paediatric complete,6851k,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,nihon kohden,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0101-002,philips 3 lead trunk cable m1510a,78834,unit,fast moving item,company site office,na,biomedical,no,1,16,0.0,0.0,hewlett packard,active,0,4
+bp0004,cables lead wires or any part of it,01-1601-0101-003,philips 3 lead ecg calble m1613a,78834,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,hewlett packard,active,0,2
+bp0004,cables lead wires or any part of it,01-1601-0101-005,extension philips 1900b,78834,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,hewlett packard,active,0,3
+bp0004,cables lead wires or any part of it,01-1601-0103-001,3 lead cable,78353a,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,hewlett packard,active,0,0
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0203-0301-009,air hose 35m critikon,bp8800,unit,one off,others,vendor - by purchase order,biomedical,no,0,15,0.0,0.0,colin,active,0,0
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0203-0302-004,tube l mini,bp8000,unit,one off,others,vendor - by purchase order,biomedical,no,0,20,0.0,0.0,colin,active,0,0
+bp0003,bulbs lamps,01-0305-0101-001,bulb 62v05a,clement clarke,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,clements,active,0,0
+bp0001,batteries ups,01-0503-0102-002,rechargeable battery,6851k,unit,just in time,centralized,na,biomedical,no,0,47,0.0,0.0,nihon kohden,active,0,0
+bp0001,batteries ups,01-0401-0201-001,nihon kohden tec-7100k battery,cardiolife tec-7100k,unit,just in time,centralized,na,biomedical,no,0,14,0.0,0.0,nihon kohden,active,0,3
+bp0001,batteries ups,01-0401-0201-004,rechargeable battery lcs-2912nk,cardiolife tec-7100k,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,nihon kohden,active,0,11
+bp0001,batteries ups,01-0503-0102-022,rechargeable battery 12v 19ah,6851k,unit,just in time,centralized,na,biomedical,no,0,15,0.0,0.0,nihon kohden,active,0,0
+bp0001,batteries ups,01-0503-0105-001,nihon kohden 2012nk battery,kics 2012nk,unit,just in time,centralized,na,biomedical,no,0,3,0.0,0.0,nihon kohden,active,0,2
+bp0001,batteries ups,01-1604-1801-001,battery 12v 3700mah,2300 series,unit,just in time,centralized,na,biomedical,no,0,2,0.0,0.0,nihon kohden,active,0,0
+bp0001,batteries ups,01-0903-0103-010,battery rechargeable wconnector 72v,infusomat p,unit,just in time,centralized,na,biomedical,no,0,20,0.0,0.0,bbraun,active,0,25
+bp0001,batteries ups,01-0802-0201-056,battery,hd-secura,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,bbraun,active,0,0
+bp0001,batteries ups,01-0903-0101-002,rechargeable battery 72v 18ah,dropmat,unit,just in time,centralized,na,biomedical,no,1,10,0.0,0.0,bbraun,active,0,0
+bp0001,batteries ups,01-0903-0104-001,battery ifusomat bbraun fm,infusomat fm,unit,just in time,centralized,na,biomedical,no,0,30,0.0,0.0,bbraun,active,0,9
+bp0001,batteries ups,01-0903-0205-002,rechargeable battery 963v 15ah,top 5200,unit,just in time,centralized,na,biomedical,no,0,20,0.0,0.0,top,active,0,1
+bp0001,batteries ups,01-0903-0201-005,rechargeable battery d84d8712v 900mahtop 3100 battery,top 3100,unit,just in time,centralized,na,biomedical,no,0,40,0.0,0.0,top,active,0,25
+bp0001,batteries ups,01-0903-0203-001,rechargeable battery,top 2200,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,top,active,0,0
+bp0001,batteries ups,01-1909-0101-005,rechargeable battery top 5300 12v 700mah,top 5100,unit,just in time,centralized,na,biomedical,no,0,11,0.0,0.0,top,active,0,49
+bp0025,sensors detectors,01-0903-0201-001,drop sensor t31 88t,top 3100,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,top,active,0,0
+bp0001,batteries ups,01-1909-0201-001,drager oxylog 2000 battery,stc523,unit,just in time,centralized,na,biomedical,no,0,13,0.0,0.0,terumo,active,0,1
+bp0001,batteries ups,01-1909-0201-017,battery,stc523,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,terumo,active,0,0
+bp0005,casing covers brackets latches part holders,01-0901-0701-003,corner bracket,amenic,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,ameda,active,0,0
+bp0005,casing covers brackets latches part holders,01-0901-0201-013,corner bracket,amelette,unit,one off,others,vendor - by purchase order,biomedical,no,0,55,0.0,0.0,ameda,active,0,23
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0901-0202-001,ameda tube grommet,t1500,unit,one off,others,vendor - by purchase order,biomedical,no,0,4,0.0,0.0,ameda,active,0,4
+bp0025,sensors detectors,01-0903-0101-009,drop sensor complete infusomat,dropmat,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,bbraun,active,0,0
+bp0025,sensors detectors,01-0903-0103-003,infusomat drop sensor complete,infusomat,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,bbraun,active,0,4
+bp0025,sensors detectors,01-0903-0102-010,bbraun drop sensor complete 34502629,8715041,unit,fast moving item,company site office,na,biomedical,no,1,12,0.0,0.0,bbraun,active,0,8
+bp0013,heater elements,01-0803-0102-015,element replacement kit,mr700730,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,fisher paykel,active,0,0
+bp0013,heater elements,01-0803-0102-001,heater wire,mr700730,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,fisher paykel,active,0,0
+bp0026,solenoids valves gauges,01-0802-0503-013,solenoid valve - dual port,4008s,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,fresenius,active,0,4
+bp0026,solenoids valves gauges,01-0802-0503-029,fresenius 4008s pressure reducing valve,4008s,unit,fast moving item,company site office,na,biomedical,no,1,4,0.0,0.0,fresenius,active,0,1
+bp0012,filters,01-0901-0304-003,air shield filter pack of 4 c400 450,c400 450,unit,fast moving item,company site office,na,biomedical,no,1,100,0.0,0.0,air shields,active,0,21
+bp0012,filters,01-0901-0302-003,air filter pack of 4,c100,unit,fast moving item,company site office,na,biomedical,no,10,200,0.0,0.0,air shields,active,0,0
+bp0012,filters,01-0901-0302-027,bacterial filter,c100,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,air shields,active,0,0
+bp0003,bulbs lamps,01-2602-0200-015,bulb halogen 12v 50v leica,hs-100,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,leica,active,0,3
+bp0003,bulbs lamps,01-1305-0101-001,halogen bulb 12v 50w,m690,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,leica,active,0,0
+bp0003,bulbs lamps,01-1301-0604-001,bulb osram 64261 12v 30w,dmls,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,leica,active,0,17
+bp0009,electrodes,01-0504-0101-004,potassium electrode,m614,unit,just in time,centralized,na,biomedical,yes,0,2,0.0,0.0,chiron,active,3,0
+bp0009,electrodes,01-0504-0101-013,electroderefill cassette,m614,unit,just in time,centralized,na,biomedical,yes,0,1,0.0,0.0,chiron,active,3,0
+bp0009,electrodes,01-0202-0101-001,electrodepo2,m238,unit,just in time,centralized,na,biomedical,yes,0,3,0.0,0.0,chiron,active,3,0
+bp0009,electrodes,01-0202-0101-003,electrodeph,m238,unit,just in time,centralized,na,biomedical,yes,0,3,0.0,0.0,chiron,active,3,0
+bp0003,bulbs lamps,01-1301-0000-007,bulb olympus 6v10wge ax2017,chz series,unit,fast moving item,company site office,na,biomedical,no,1,27,0.0,0.0,olympus,active,0,11
+bp0003,bulbs lamps,01-1301-0101-001,bulb 6v 20w,olympus,unit,fast moving item,company site office,na,biomedical,no,1,86,0.0,0.0,olympus,active,0,46
+bp0003,bulbs lamps,01-1301-0102-013,bulb 6v 30w olympus,ch series 7 bh series,unit,fast moving item,company site office,na,biomedical,no,1,100,0.0,0.0,olympus,active,0,0
+bp0001,batteries ups,01-2300-0201-002,battery aaa alkaline,common,unit,fast moving item,company site office,na,biomedical,no,20,1000,0.0,0.0,energizer,active,0,1
+bp0001,batteries ups,01-2300-0201-003,battery c alkaline,common,unit,fast moving item,company site office,na,biomedical,no,10,600,0.0,0.0,energizer,active,0,175
+bp0001,batteries ups,01-2300-0201-004,battery d alkaline,common,unit,fast moving item,company site office,na,biomedical,no,10,400,0.0,0.0,energizer,active,0,49
+bp0001,batteries ups,01-2300-0201-005,battery 9v alkaline,common,unit,fast moving item,company site office,na,biomedical,no,10,200,0.0,0.0,energizer,active,0,26
+bp0001,batteries ups,01-0203-0101-002,critikon 8100 battery,8101,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,critikon,active,0,4
+bp0001,batteries ups,01-0203-0104-003,battery 6v,dinamap procare 300,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,critikon,active,0,0
+bp0001,batteries ups,01-0203-0403-001,rechargeable battery 6v,spot vital,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,welch allyn,active,0,0
+bp0001,batteries ups,01-1201-0101-008,battery rech 36v 18ah,6-series,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,welch allyn,active,0,1
+bp0001,batteries ups,01-1502-0101-011,rechargeable battery 35v,welch allyn,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,welch allyn,active,0,0
+bp0003,bulbs lamps,01-2404-0101-004,halogen bulb 12v 100w 6834 fo,polydoros,unit,fast moving item,company site office,na,biomedical,no,1,101,0.0,0.0,siemens,active,0,12
+bp0003,bulbs lamps,01-2406-0301-001,bulbcollimator12v 100w philips 64625 50hr,mobilett b,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,siemens,active,0,14
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0202-0102-006,sample reagent tube kit,m248,unit,just in time,centralized,na,biomedical,no,0,2,0.0,0.0,chiron,active,0,0
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0202-0102-011,pre-heater tubing kit,m248,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,chiron,active,0,0
+bp0025,sensors detectors,01-1603-0401-020,oxiband adult neonatal sensor,npb 190,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,nellcor,active,0,1
+bp0025,sensors detectors,01-1603-0201-002,oxi-clip finger sensor,4500,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,invivo,active,0,0
+bp0025,sensors detectors,01-1603-2201-006,graseby solaris spo2 finger sensor adult,340,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,palco lab,active,0,2
+bp0004,cables lead wires or any part of it,01-1601-0701-013,ecg 5 lead grabber set iec,sc6000,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,siemens,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0702-002,datex ohmeda 3 lead wire,sg9000,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,siemens,active,0,3
+bp0004,cables lead wires or any part of it,01-1601-0703-002,3 lead wire,sc7000,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,siemens,active,0,0
+bp0004,cables lead wires or any part of it,01-1604-0901-001,spo2 extension cable,sc7000,unit,fast moving item,company site office,na,biomedical,no,1,25,0.0,0.0,siemens,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-0101-001,nellcor spo2 extension cable sensor dec-8,n-185,unit,fast moving item,company site office,na,biomedical,no,1,40,0.0,0.0,nellcor,active,0,6
+bp0004,cables lead wires or any part of it,01-1603-0104-001,extension cable symphony,n3000,unit,fast moving item,company site office,na,biomedical,no,1,11,0.0,0.0,nellcor,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-0104-007,nellcor spo2 extension cable original doc 10,n3000,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,nellcor,active,0,4
+bp0025,sensors detectors,01-1603-0104-003,nellcor spo2 finger sensor pediatric spot-check dura-y sensor,n3000,unit,fast moving item,company site office,na,biomedical,no,1,16,0.0,0.0,nellcor,active,0,1
+bp0025,sensors detectors,01-1603-0102-001,nellcor spo2 finger clip spo2 sensor ds100a,n-190,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,nellcor,active,0,44
+bp0025,sensors detectors,01-1603-0103-002,dura-y multi site sensor,n-195,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,nellcor,active,0,0
+bp0025,sensors detectors,01-1603-0103-006,oxygen sensor adultneonatal oxiband,n-195,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,nellcor,active,0,0
+bp0003,bulbs lamps,01-1201-0101-004,bulb welch allyn 08500,6-series,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,welch allyn,active,0,3
+bp0003,bulbs lamps,01-1502-0101-001,bulb,welch allyn,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,welch allyn,active,0,0
+bp0003,bulbs lamps,01-1502-0101-003,bulb welch allyn 03000,welch allyn,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,welch allyn,active,0,8
+bp0003,bulbs lamps,01-1502-0101-004,bulb welch allyn 03400,welch allyn,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,welch allyn,active,0,15
+bp0003,bulbs lamps,01-1502-0101-009,bulb welch allyn 04400,welch allyn,unit,fast moving item,company site office,na,biomedical,no,1,14,0.0,0.0,welch allyn,active,0,1
+bp0003,bulbs lamps,01-1203-0301-001,lamp for mfivdx,udx-300,unit,fast moving item,company site office,na,biomedical,no,1,2,0.0,0.0,welch allyn,active,0,0
+bp0003,bulbs lamps,01-1505-0101-002,bulb halogen 228v 50w,hanaulux,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,heraeus,active,0,0
+bp0003,bulbs lamps,01-1505-0101-004,bulb hanaulux blue 228v 90w 13090 nr56053198 heraeus,blue 13090,unit,fast moving item,company site office,na,biomedical,no,1,81,0.0,0.0,hanaulux,active,0,8
+bp0003,bulbs lamps,01-1301-0603-001,bulb philips 409843 type 6550 15v 150w 409843,mel 61,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,na,active,0,1
+bp0014,hoses tubings adaptors couplers connectors pipes,01-1601-0503-010,oxytip interconnectuniversal,s5 ccm,unit,fast moving item,company site office,na,biomedical,no,1,23,0.0,0.0,na,active,0,0
+bp0001,batteries ups,01-0901-0304-008,rechargeable battery 84v 300ah,c400 450,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,na,active,0,0
+bp0001,batteries ups,01-1603-1401-001,air shield c100 rechargeable battery 6v 25ah,s5 ccm,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,na,active,0,5
+bp0001,batteries ups,01-1603-1403-002,battery 12v,biox 3740,unit,just in time,centralized,na,biomedical,no,0,3,0.0,0.0,na,active,0,0
+bp0001,batteries ups,01-1601-0201-039,rechargeable battery 12v,90385,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,na,active,0,0
+bp0014,hoses tubings adaptors couplers connectors pipes,01-1907-0101-003,eshman tapered connector,suc 84100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,na,active,0,7
+bp0004,cables lead wires or any part of it,01-1604-1401-001,300 series 3 lead trunk cable 3m10,s5 compact,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0503-013,datex ohmeda spo2 extension cable oxy-ol3,s5 ccm,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,na,active,0,3
+bp0004,cables lead wires or any part of it,01-1602-0503-003,ecg trunk cable,s5 ccm,unit,one off,others,vendor - by purchase order,biomedical,no,0,4,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0503-007,oxytip interconnect cable,s5 ccm,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-0402-004,spo2 extension cable,s5,unit,fast moving item,company site office,na,biomedical,no,1,27,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-1405-002,extension cable ts-m3,trusat,unit,fast moving item,company site office,na,biomedical,no,1,14,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1604-1401-003,extension cable ts-n3,s5,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,na,active,0,2
+bp0004,cables lead wires or any part of it,01-1601-0201-004,novametrix spo2 cable adaptor nor,90385,unit,fast moving item,company site office,na,biomedical,no,1,11,0.0,0.0,na,active,0,5
+bp0004,cables lead wires or any part of it,01-1601-0201-009,3 lead wire set,90385,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0201-010,spacelab 3 lead ecg trunk cable,90385,unit,fast moving item,company site office,na,biomedical,no,1,11,0.0,0.0,na,active,0,3
+bp0004,cables lead wires or any part of it,01-1601-0201-012,3 lead ecg shilded patient cable for pcms only,90385,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0201-013,5 lead ecg shilded patient cable for 9060090700,90385,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0501-003,ecg cable,as3,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,na,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-0401-027,spo2 extension cable,s5,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-2202-0000-003,oxygen sensor c-1,7200,unit,fast moving item,company site office,na,biomedical,yes,1,10,0.0,0.0,na,active,6,0
+bp0025,sensors detectors,01-2202-0101-005,flow sensor q2 weprom,7200,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,na,active,0,1
+bp0025,sensors detectors,01-2202-0101-006,exhalation sensor q3t3,7200,unit,fast moving item,company site office,na,biomedical,no,1,2,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-2202-1501-002,datex ohmeda flow sensor 1503-3856-000 pendek,aestiva 5,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,na,active,0,7
+bp0025,sensors detectors,01-1601-0503-001,skin temperature probe,s5 ccm,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-1601-0503-004,oxytip finger sensor,s5 ccm,unit,fast moving item,company site office,na,biomedical,no,1,22,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-1601-0503-011,spo2 finger sensor,s5 ccm,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,na,active,0,0
+bp0022,power supply unit pcb or module transfomer,01-0901-0302-020,retrokit power,c100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,na,active,0,0
+bp0022,power supply unit pcb or module transfomer,01-0803-0103-002,power pcb assembly,900mr,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-1603-1402-002,spo2 reusable finger sensor oxy-f4-h,3800,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,na,active,0,0
+bp0023,ppm servicemaintenance repair kits,01-1601-0502-008,pm kit as5,s5,unit,fast moving item,company site office,na,biomedical,no,1,18,0.0,0.0,na,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-0901-0302-021,display board pcb,c100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,na,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-0803-0103-001,control pcb assembly,900mr066,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,na,active,0,0
+bp0018,motors micromotors carbon brushes,01-0901-0306-001,fan motor,ti-100,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-1601-0201-003,novametrix spo2 probe finger adult,90385,unit,fast moving item,company site office,na,biomedical,no,1,11,0.0,0.0,na,active,0,0
+bp0011,equipment specific parts,01-1907-0101-001,suction jar shatterproof plastic,suc 84100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,na,active,0,0
+bp0011,equipment specific parts,01-1907-0102-006,clement sp blue inlet nipple,82620,unit,one off,others,vendor - by purchase order,biomedical,no,0,30,0.0,0.0,na,active,0,3
+bp0028,transducers probes,01-1601-0201-041,bds pressure tranducer p23xl-1,90385,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,na,active,0,0
+bp0028,transducers probes,01-1601-0201-033,argon bd pressure transducer p23xl,90385,unit,just in time,centralized,na,biomedical,no,0,7,0.0,0.0,na,active,0,1
+bp0005,casing covers brackets latches part holders,01-1907-0101-002,eshman spare lid for received jar,suc 84100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,na,active,0,0
+bp0025,sensors detectors,01-0901-0101-001,dynal skin temp probe,v850,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,atom,active,0,0
+bp0025,sensors detectors,01-1601-1301-006,philips spo2 finger sensor chile m1193a,v24,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,agilent,active,0,2
+bp0004,cables lead wires or any part of it,01-1601-1301-003,8-12 pin spo2 sensor adaptor cable,v24,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,agilent,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-1301-004,3-lead ecg patient trunk cable aam,v24,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,agilent,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-1301-005,philips 3 lead ecg mini clip m1608,v24,unit,fast moving item,company site office,na,biomedical,no,1,3,0.0,0.0,agilent,active,0,1
+bp0006,cuffs,01-2002-0101-001,cuff cylindrical 18 ats,ats 15002000,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,zimmer,active,0,2
+bp0006,cuffs,01-2002-0101-006,cuff cylindrical 30 ats,ats 15002000,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,zimmer,active,0,3
+bp0023,ppm servicemaintenance repair kits,01-2202-0302-015,maintenance kit 3000h,sv300,unit,fast moving item,company site office,na,biomedical,no,1,7,0.0,0.0,siemens,active,0,0
+bp0023,ppm servicemaintenance repair kits,01-2202-0303-007,maintenance kit 5000h,sv300,unit,fast moving item,company site office,na,biomedical,no,1,7,0.0,0.0,siemens,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-2202-0302-019,air module,sv300,unit,just in time,centralized,na,biomedical,no,0,2,0.0,0.0,siemens,active,0,0
+bp0014,hoses tubings adaptors couplers connectors pipes,01-2202-0401-007,connector sprilog sensor,evita,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,draeger,active,0,13
+bp0006,cuffs,01-0203-0102-001,adult cuff,9300xl,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,critikon,active,0,0
+bp0006,cuffs,01-0203-0103-001,small adult cuff,1846sxbp8800,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,critikon,active,0,0
+bp0006,cuffs,01-0203-0103-002,child cuff,1846sx,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,critikon,active,0,3
+bp0019,o-rings belts seals gaskets washers,01-2202-0801-007,o-ring,ref-vent 100-v,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,ulco,active,0,2
+bp0019,o-rings belts seals gaskets washers,01-0101-0101-013,sealbodok,elite 615,unit,fast moving item,company site office,na,biomedical,no,10,210,0.0,0.0,ulco,active,0,2
+bp0011,equipment specific parts,01-0101-0101-036,mk4 stainless stell medical air,elite 615,unit,one off,others,vendor - by purchase order,biomedical,no,0,40,0.0,0.0,ulco,active,0,23
+bp0011,equipment specific parts,01-0104-0101-005,silencer,ev500,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,ulco,active,0,0
+bp0011,equipment specific parts,01-0101-0101-032,12 clip,elite 615,unit,one off,others,vendor - by purchase order,biomedical,no,0,50,0.0,0.0,ulco,active,0,0
+bp0011,equipment specific parts,01-0101-0101-033,916 clip,elite 615,unit,one off,others,vendor - by purchase order,biomedical,no,0,50,0.0,0.0,ulco,active,0,0
+bp0005,casing covers brackets latches part holders,01-0203-0301-007,colin bp 8800 front case,bp8800,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,colin,active,0,1
+bp0011,equipment specific parts,01-0203-0302-005,colin luer lock fitting,bp8000,unit,one off,others,vendor - by purchase order,biomedical,no,0,32,0.0,0.0,colin,active,0,14
+bp0006,cuffs,01-1903-0101-003,cuff complete adult,accoson,unit,fast moving item,company site office,na,biomedical,no,10,200,0.0,0.0,accoson,active,0,0
+bp0006,cuffs,01-1903-0101-005,cuff complete pead accoson,accoson,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,accoson,active,0,3
+bp0006,cuffs,01-1903-0101-019,bp cuff bandage adult acoson,accoson,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,accoson,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-1909-0305-001,e module,perfusor compact s,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,bbraun,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-0903-0105-001,n module 220-240v b braun 34506683,perfusor compact,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,bbraun,active,0,2
+bp0015,keyboards keypads remotes,01-0903-0104-006,foil keyboard bbraun,infusomat fm,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,bbraun,active,0,1
+bp0001,batteries ups,01-0901-0105-001,rechargeable battery atom 12v,v-85080,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,atom,active,0,0
+bp0003,bulbs lamps,01-1602-0101-002,medela lamp body madela,medela,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,medela,active,0,3
+bp0003,bulbs lamps,01-1602-0101-004,medela lamp grid madela,38,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,medela,active,0,6
+bp0003,bulbs lamps,01-1602-0201-002,phothotherapy lamp phototherapy tl2052,atomphilips,unit,fast moving item,company site office,na,biomedical,no,10,200,0.0,0.0,atomphilips,active,0,54
+bp0003,bulbs lamps,01-1602-0201-003,phototherapy lamp tld 3003,atomphilips,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,atomphilips,active,0,250
+bp0003,bulbs lamps,01-1602-0201-007,phototherapy lamp 4003,atomphilips,unit,fast moving item,company site office,na,biomedical,no,10,200,0.0,0.0,atomphilips,active,0,25
+bp0025,sensors detectors,01-1603-0401-008,po finger clip sensor,3740,unit,one off,others,vendor - by purchase order,biomedical,no,0,15,0.0,0.0,ohmeda,active,0,0
+bp0025,sensors detectors,01-1603-0401-009,po ohmeda flex 11 sensor,3740,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,ohmeda,active,0,0
+bp0025,sensors detectors,01-1603-0401-010,ear clip sensor,3740,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,ohmeda,active,0,0
+bp0007,diaphragms pumps,01-0903-0105-002,a module b braun pump,perfusor compact,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,bbraun,active,0,1
+bp0001,batteries ups,01-1601-0701-004,battery,sc6000,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,siemens,active,0,0
+bp0011,equipment specific parts,01-0903-0201-009,top 3300 handle main unit t63356022,top 3100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,top,active,0,0
+bp0011,equipment specific parts,01-1909-0101-004,top 5100 power regulator kws10-15,top 5100,unit,fast moving item,company site office,na,biomedical,no,1,26,0.0,0.0,top,active,0,7
+bp0011,equipment specific parts,01-1909-0104-002,top 5300 base with handle t6535604,top 5300,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,top,active,0,1
+bp0011,equipment specific parts,01-1910-0101-003,slider subass,top 5300,unit,one off,others,vendor - by purchase order,biomedical,no,0,15,0.0,0.0,top,active,0,0
+bp0011,equipment specific parts,01-1909-0201-004,top 5300 clamp unit t653-044,stc523,unit,one off,others,vendor - by purchase order,biomedical,no,0,20,0.0,0.0,terumo,active,0,1
+bp0011,equipment specific parts,01-1909-0204-006,boot unit,te-311,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,terumo,active,0,0
+bp0011,equipment specific parts,01-1909-0204-007,dial unit,te-311,unit,one off,others,vendor - by purchase order,biomedical,no,0,60,0.0,0.0,terumo,active,0,14
+bp0005,casing covers brackets latches part holders,01-1909-0201-016,slider cover unit,stc523,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,terumo,active,0,0
+bp0005,casing covers brackets latches part holders,01-1909-0204-015,sypu lower case,te-311,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,terumo,active,0,0
+bp0011,equipment specific parts,01-1909-0302-001,universal clamp complete,8715041,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,bbraun,active,0,1
+bp0011,equipment specific parts,01-1909-0305-002,drive unit complete,perfusor compact s,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,bbraun,active,0,0
+bp0022,power supply unit pcb or module transfomer,01-1909-0304-005,sypu a modulebattery rable power pack board,perfusor compact,unit,just in time,centralized,na,biomedical,no,1,2,0.0,0.0,bbraun,active,0,0
+bp0001,batteries ups,01-1909-0701-001,rechargeable battery,404,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,akas,active,0,0
+bp0003,bulbs lamps,01-2009-0101-001,bulb fml2tex-n for eye treadment chair,md600u,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,option,active,0,0
+bp0023,ppm servicemaintenance repair kits,01-2202-1301-004,ppm kit 10k for 104 gui,npb 840,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,nellcor,active,0,0
+bp0004,cables lead wires or any part of it,01-0401-0101-002,physio control lp9b 3 lead trunk cable,lp9b,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,physio control,active,0,10
+bp0011,equipment specific parts,01-0401-0101-009,recorder assy,lp9b,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,physio control,active,0,0
+bp0011,equipment specific parts,01-0401-0101-003,physio control lp9b printer roller assy 21330-000656,lp9b,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,physio control,active,0,2
+bp0003,bulbs lamps,01-0306-0203-007,bulb hitachi halogen lamp 12v 20w pn705-0840,h-747,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,hitachi,active,0,3
+bp0001,batteries ups,01-0203-1201-001,battery omron 48v 16 ah,hem-907,unit,just in time,centralized,na,biomedical,no,0,30,0.0,0.0,omron,active,0,18
+bp0003,bulbs lamps,01-2205-0301-001,xenon lamp 300,400 vip,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,fujinon,active,0,0
+bp0003,bulbs lamps,01-1505-0301-001,ol bulb halogen 24v 150w wo reflector,rx 600,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,eschman,active,0,21
+bp0003,bulbs lamps,01-1301-0701-001,bulb halogen 12v 100w reflector,s4opmics,unit,just in time,centralized,na,biomedical,no,0,20,0.0,0.0,carl zeiss,active,0,0
+bp0003,bulbs lamps,01-1301-0701-003,mic bulb halogen 12v 100w reflector,s4opmics,unit,just in time,centralized,na,biomedical,no,0,20,0.0,0.0,carl zeiss,active,0,0
+bp0003,bulbs lamps,01-1301-0702-001,mic lamp regulation board,opmi 6 on s3,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,carl zeiss,active,0,0
+bp0003,bulbs lamps,01-1305-0201-001,halogen bulb 6v 30wcarl zies,opm1,unit,just in time,centralized,na,biomedical,no,0,8,0.0,0.0,carl zeiss,active,0,2
+bp0011,equipment specific parts,01-1301-0104-002,olympus ch-120v30wsb,bx4050ch40ch30,unit,fast moving item,company site office,na,biomedical,no,1,7,0.0,0.0,olympus,active,0,4
+bp0001,batteries ups,01-0401-0101-001,battery for physio control defibrillator lp9b,lp9b,unit,just in time,centralized,na,biomedical,no,0,12,0.0,0.0,physio control,active,0,0
+bp0001,batteries ups,01-0401-0104-002,life pack nicd battery,lp12,unit,just in time,centralized,na,biomedical,no,0,4,0.0,0.0,physio control,active,0,0
+bp0001,batteries ups,01-0401-0104-003,rechargeable battery,lp12,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,physio control,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-0401-0101-010,main pcb assembly,lp9b,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,physio control,active,0,0
+bp0001,batteries ups,01-0401-0502-002,rechargeable battery 12v 45ah,codemaster,unit,just in time,centralized,na,biomedical,no,0,2,0.0,0.0,hewlett packard,active,0,0
+bp0001,batteries ups,01-0109-0401-001,battery ups,na,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,unicom,active,0,0
+bp0007,diaphragms pumps,01-2203-0101-012,diaphragm silicon,iv100b,unit,fast moving item,company site office,na,biomedical,no,1,30,0.0,0.0,sechrist,active,0,24
+bp0015,keyboards keypads remotes,01-0503-0302-003,keyboard panel,106,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,suzuken,active,0,0
+bp0011,equipment specific parts,01-0503-0302-007,thermal head,106,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,suzuken,active,0,0
+bp0011,equipment specific parts,01-0503-0302-009,printer roller spool,106,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,suzuken,active,0,0
+bp0011,equipment specific parts,01-0901-0101-005,pbinverter,v850,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,atom,active,0,0
+bp0003,bulbs lamps,01-1202-0301-001,bulb heine x0488104 6v binocular,oculight gl,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,iris medical,active,0,2
+bp0011,equipment specific parts,01-0803-0101-002,infant humidifier chamber,mr600601602,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,fisher paykel,active,0,0
+bp0011,equipment specific parts,01-0803-0102-021,fisher paykel electrical adaptor 900mr558,900mr558,unit,fast moving item,company site office,na,biomedical,no,1,21,0.0,0.0,fisher paykel,active,0,3
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0803-0102-002,fisherpaykel hose heater wire 900mr751,mr700730,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,fisher paykel,active,0,8
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0803-0102-005,fisher paykel hose heater wire assy 900mr510,mr700730,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,fisher paykel,active,0,0
+bp0004,cables lead wires or any part of it,01-0502-0201-029,valleylab cable bipolar active,sse 2l,unit,fast moving item,company site office,na,biomedical,no,1,6,0.0,0.0,valleylab,active,0,3
+bp0004,cables lead wires or any part of it,01-0502-0201-030,cable bipolar forceps,sse 2l,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,valleylab,active,0,0
+bp0004,cables lead wires or any part of it,01-0502-0201-039,valleylab esu handseitching-setch pencil e2100,sse 2l,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,valleylab,active,0,2
+bp0025,sensors detectors,01-1603-0501-002,finger probe spo2 sensor,poet te plus,unit,fast moving item,company site office,na,biomedical,no,1,4,0.0,0.0,criticare,active,0,0
+bp0001,batteries ups,01-1601-1501-003,nicked rechargeable battery 16vdc 25ah,sc404,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,propaq,active,0,0
+bp0005,casing covers brackets latches part holders,01-1602-0601-003,holder bulb assy,biliblanket,unit,fast moving item,company site office,na,biomedical,no,1,12,0.0,0.0,ohmeda,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-0401-011,oxylead interconnect cable,3740,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,ohmeda,active,0,0
+bp0025,sensors detectors,01-1603-0801-001,spo2 finger sensor,s100e,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,simed,active,0,0
+bp0025,sensors detectors,01-1601-0402-007,spo2 probeneonatestater kit,accutor plus,unit,fast moving item,company site office,na,biomedical,no,1,4,0.0,0.0,datascope,active,0,0
+bp0014,hoses tubings adaptors couplers connectors pipes,01-1601-0405-001,hose connect trio,trio,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,datascope,active,0,0
+bp0006,cuffs,01-1601-0403-005,cuff infant,passport 2lt ired,unit,fast moving item,company site office,na,biomedical,no,1,50,0.0,0.0,datascope,active,0,25
+bp0011,equipment specific parts,01-0503-0102-006,nihon kohden paper shaft aaa-20473 20013,6851k,unit,one off,others,vendor - by purchase order,biomedical,no,0,4,0.0,0.0,nihon kohden,active,0,3
+bp0011,equipment specific parts,01-0503-0102-016,nihon kohden 6851k strap 38cm,6851k,unit,one off,others,vendor - by purchase order,biomedical,no,0,11,0.0,0.0,nihon kohden,active,0,10
+bp0005,casing covers brackets latches part holders,01-0601-0201-003,cover for battery,hs-100,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,huntleigh,active,0,1
+bp0025,sensors detectors,01-1603-0603-002,novametrix spo2 finger sensor y,515c,unit,fast moving item,company site office,na,biomedical,no,1,23,0.0,0.0,novametrix,active,0,3
+bp0025,sensors detectors,01-1603-0603-003,spo2 finger sensor 8744,515c,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,novametrix,active,0,0
+bp0025,sensors detectors,01-1603-0601-002,reusable oxysnap finger sensor,cosmo 7100,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,novametrix,active,0,0
+bp0025,sensors detectors,01-1601-0101-001,spo2 adult finger tranducer,78834,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,hewlett packard,active,0,3
+bp0025,sensors detectors,01-1601-0105-002,pead spo 2 sensor,virdia series 50a,unit,fast moving item,company site office,na,biomedical,no,1,2,0.0,0.0,hewlett packard,active,0,0
+bp0025,sensors detectors,01-1601-0106-001,spo2 finger sensor adult,m2601a,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,hewlett packard,active,0,0
+bp0001,batteries ups,01-1609-0301-001,rechargeable battery 12v 12ah,6201,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,baxter,active,0,0
+bp0005,casing covers brackets latches part holders,01-1909-0101-002,upper casingclampsheet,5100,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,top,active,0,0
+bp0022,power supply unit pcb or module transfomer,01-1909-0101-003,power supply regulator,5100,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,top,active,0,0
+bp0002,blankets mattresses,01-1810-0101-002,ripple mattress individual cell,alphabed,unit,fast moving item,company site office,na,biomedical,no,1,30,0.0,0.0,huntleigh,active,0,0
+bp0007,diaphragms pumps,01-1803-0101-003,diapharm,alphabed,unit,fast moving item,company site office,na,biomedical,no,1,100,0.0,0.0,huntleigh,active,0,14
+bp0011,equipment specific parts,01-1803-0101-004,silencer bag assy,alphabed,unit,one off,others,vendor - by purchase order,biomedical,no,0,100,0.0,0.0,huntleigh,active,0,7
+bp0023,ppm servicemaintenance repair kits,01-2202-1901-001,5k preventive maintenance kitvela,avea,unit,fast moving item,company site office,na,biomedical,no,1,6,0.0,0.0,viasys vela,active,0,0
+bp0025,sensors detectors,01-1603-1604-001,finger probe adult 15ftadult reuble oximeter sensor,2100,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,dolphin,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-1604-002,extension cable 8ft24m,2100,unit,fast moving item,company site office,na,biomedical,no,1,5,0.0,0.0,dolphin,active,0,0
+bp0001,batteries ups,01-1603-2101-001,rechargeable battery,paspot sl,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,datascope,active,0,0
+bp0001,batteries ups,01-0203-0601-002,battery,accutor plus,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,datascope,active,0,0
+bp0004,cables lead wires or any part of it,01-1604-1601-001,philips spo2 sensor adapter cable m1940a,m1205a,unit,one off,others,vendor - by purchase order,biomedical,no,0,5,0.0,0.0,virdia,active,0,2
+bp0001,batteries ups,01-1609-0102-001,rechargeable battery 6v 12ah,pc 2tx,unit,just in time,centralized,na,biomedical,no,0,40,0.0,0.0,graseby,active,0,12
+bp0003,bulbs lamps,01-1620-0100-001,phothotherapy lamp bulb ultraviolet uv-al 100w13,spectra 311350,unit,fast moving item,company site office,na,biomedical,no,1,100,0.0,0.0,daavlin,active,0,0
+bp0003,bulbs lamps,01-1620-0100-002,phothotherapy lamp bulb ultraviolet uv-b tl 100w12,spectra 311350,unit,fast moving item,company site office,na,biomedical,no,1,70,0.0,0.0,daavlin,active,0,0
+bp0026,solenoids valves gauges,01-1803-0102-001,rp valve body assembly,alphabed plus,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,huntleigh,active,0,0
+bp0005,casing covers brackets latches part holders,01-1803-1201-001,handle bracket set,1010,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,aerocare,active,0,0
+bp0011,equipment specific parts,01-1803-1201-002,compressor,1010,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,aerocare,active,0,0
+bp0011,equipment specific parts,01-1803-1401-001,air reservoir,app 2000,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,bantex,active,0,0
+bp0007,diaphragms pumps,01-1803-1401-002,pumping set,app 2000,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,bantex,active,0,0
+bp0013,heater elements,01-1806-0101-001,element heating,chamion,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,haraeus,active,0,1
+bp0011,equipment specific parts,01-1902-0202-001,sl 6v 20w toeimeter,lm770,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,nidek,active,0,0
+bp0003,bulbs lamps,01-1902-0401-001,bulb 12 v 30 w,ns-iv,unit,fast moving item,company site office,na,biomedical,no,1,8,0.0,0.0,nikon,active,0,5
+bp0004,cables lead wires or any part of it,01-1603-0901-002,patient extension cable 8,2000,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,ivy,active,0,4
+bp0024,printed circuit boards pcb other than power supply,01-1302-0101-002,pcbdisplay,myomed 432,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,jh-enraf,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-1302-0101-003,pcbmain,myomed 432,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,jh-enraf,active,0,0
+bp0011,equipment specific parts,01-1401-0102-001,pari automizer upper section,inhalierboy,unit,one off,others,vendor - by purchase order,biomedical,no,0,4,0.0,0.0,pari,active,0,1
+bp0011,equipment specific parts,01-1401-0102-003,nozzle complete,inhalierboy,unit,one off,others,vendor - by purchase order,biomedical,no,0,4,0.0,0.0,pari,active,0,0
+bp0006,cuffs,01-0203-0501-005,cuff single tube child,common,unit,fast moving item,company site office,na,biomedical,no,1,150,0.0,0.0,common,active,0,12
+bp0026,solenoids valves gauges,01-0804-0101-001,terumo vacuum valve,acs152,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,terumo,active,0,0
+bp0027,switchs knobsbuttons,01-0203-0301-010,sheet switch colin bp8800,bp8800,unit,one off,others,vendor - by purchase order,biomedical,no,0,30,0.0,0.0,colin,active,0,5
+bp0001,batteries ups,01-2400-0101-001,battery 72v,adaptor,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,seca,active,0,0
+bp0001,batteries ups,01-0903-0104-010,ip battery 34508210,common,unit,just in time,centralized,na,biomedical,no,0,7,0.0,0.0,common,active,0,0
+bp0003,bulbs lamps,01-1504-0101-004,bulb keeler opthalmoscope bulb 28v,common,unit,fast moving item,company site office,na,biomedical,no,1,13,0.0,0.0,common,active,0,5
+bp0014,hoses tubings adaptors couplers connectors pipes,01-0903-0202-004,tube pressure cw rubber,common,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,common,active,0,12
+bp0001,batteries ups,01-0203-0902-003,battery 6v,pm 600,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,mindray,active,0,0
+bp0001,batteries ups,01-0203-0902-006,battery mindray pm600 lc-r061r3p,pm 600,unit,just in time,centralized,na,biomedical,no,0,60,0.0,0.0,mindray,active,0,14
+bp0005,casing covers brackets latches part holders,01-0303-0301-001,case bottom,m13151a,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,agilent,active,0,0
+bp0028,transducers probes,01-0306-0203-002,probe aga,747,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,hitachi,active,0,0
+bp0022,power supply unit pcb or module transfomer,01-0401-0101-006,power convertion board,lp9b,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,physio control,active,0,0
+bp0001,batteries ups,01-0401-0402-001,rechargeable battery,cardio hid,unit,just in time,centralized,na,biomedical,no,0,1,0.0,0.0,swinnomed,active,0,0
+bp0011,equipment specific parts,01-2203-0101-003,manometer with pointer,iv100b,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,sechrist,active,0,0
+bp0023,ppm servicemaintenance repair kits,01-0101-0101-001,ppm kit,elite 615,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,ulco,active,0,0
+bp0028,transducers probes,01-0101-0101-034,o2 stainless steel oxy probe remote o2,elite 615,unit,one off,others,vendor - by purchase order,biomedical,no,0,50,0.0,0.0,ulco,active,0,10
+bp0010,electronic components,01-0401-0502-006,patient relay,codemaster,unit,just in time,centralized,na,biomedical,no,0,3,0.0,0.0,hewlett packard,active,0,0
+bp0024,printed circuit boards pcb other than power supply,01-0503-0302-013,mother board unit,106,unit,one off,others,vendor - by purchase order,biomedical,no,0,10,0.0,0.0,suzuken,active,0,0
+bp0001,batteries ups,01-0503-0801-001,battery 96v 1100mah wout connector,fx2111,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,fukuda,active,0,0
+bp0001,batteries ups,01-0609-0000-001,battery for entral feeding,kangaroo 924,unit,just in time,centralized,na,biomedical,no,0,60,0.0,0.0,kangaroo,active,0,8
+bp0010,electronic components,01-0802-0101-025,relay solid state,sps450550,unit,one off,others,vendor - by purchase order,biomedical,no,0,4,0.0,0.0,baxter,active,0,0
+bp0004,cables lead wires or any part of it,01-0802-0101-038,patient cable,sps450550,unit,one off,others,vendor - by purchase order,biomedical,no,0,4,0.0,0.0,baxter,active,0,0
+bp0005,casing covers brackets latches part holders,01-1601-0402-005,datascope bezel front hight assembly 0380-00-0359-04,accutor plus,unit,one off,others,vendor - by purchase order,biomedical,no,0,3,0.0,0.0,datascope,active,0,0
+bp0004,cables lead wires or any part of it,01-1601-0301-007,spo2 adaptor cable,athena nt,unit,fast moving item,company site office,na,biomedical,no,1,6,0.0,0.0,sw,active,0,0
+bp0012,filters,01-1907-0201-007,ameda 7 shut off filter,com 80221,unit,just in time,centralized,na,biomedical,no,0,59,0.0,0.0,ameda egnell,active,0,45
+bp0004,cables lead wires or any part of it,01-1603-0601-003,extension cable,cosmo 7100,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,novametrix,active,0,0
+bp0004,cables lead wires or any part of it,01-1603-0602-003,connector cable db-9oxysnap,cosmo 7100,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,novametrix,active,0,0
+bp0023,ppm servicemaintenance repair kits,01-2203-0101-006,sechrist ppm service kit,iv100b,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,sechrist,active,0,1
+bp0017,membranes,01-0903-0205-001,membrane sheet,top 5200,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,top,active,0,0
+bp0003,bulbs lamps,01-1301-0201-001,bulb osram 5001ba15s 6v 10w,leitz,unit,fast moving item,company site office,na,biomedical,no,1,10,0.0,0.0,leitz,active,0,7
+bp0003,bulbs lamps,01-1505-0201-001,bulb 24v 40w,ha58s,unit,just in time,centralized,na,biomedical,no,0,20,0.0,0.0,dai-iche,active,0,0
+bp0003,bulbs lamps,01-1505-0701-001,bulb halogen 50w 24v,ax 4,unit,fast moving item,company site office,na,biomedical,no,1,15,0.0,0.0,angenieuxosram,active,0,0
+bp0003,bulbs lamps,01-1505-0303-001,bulb 24v 100w,x10df duo v fs,unit,fast moving item,company site office,na,biomedical,no,1,20,0.0,0.0,angineuze,active,0,0
+bp0011,equipment specific parts,01-1601-0103-009,ic,78353a,unit,just in time,centralized,na,biomedical,no,0,10,0.0,0.0,hewlett packard,active,0,1
+bp0011,equipment specific parts,01-0901-0303-018,air shield grommet access,c300,unit,one off,others,vendor - by purchase order,biomedical,no,0,7,0.0,0.0,air shields,active,0,7
+bp0011,equipment specific parts,01-0901-0304-009,air shield iris sleeve pack of 4,c400 450,unit,one off,others,vendor - by purchase order,biomedical,no,0,106,0.0,0.0,air shields,active,0,18
+bp0011,equipment specific parts,01-1303-0101-001,htc protection sheild for hps 101,chemopharm,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,chemopharm,active,0,0
+bp0027,switchs knobsbuttons,01-1303-0101-002,medela double rocker switch madela,chemopharm,unit,one off,others,vendor - by purchase order,biomedical,no,0,1,0.0,0.0,chemopharm,active,0,1
+bp0016,mechanical components,01-1303-0202-001,medela square nut madela,mls 1200,unit,one off,others,vendor - by purchase order,biomedical,no,0,2,0.0,0.0,milestone,active,0,1
+bp0020,paddles wheels castorsbrakes,01-1402-0301-001,castor wheel with screw head 2,bp8000c,unit,one off,others,vendor - by purchase order,biomedical,no,0,50,0.0,0.0,press mate,active,0,0
+bp0028,transducers probes,01-0303-0201-003,cardiotocograph 15mhz ultrasound transducer yellow,sonicaid,unit,just in time,centralized,na,biomedical,no,0,5,0.0,0.0,oxford instrument,active,0,2
