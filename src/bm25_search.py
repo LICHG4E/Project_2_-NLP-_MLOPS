@@ -33,8 +33,10 @@ if __name__ == "__main__":
     df = pd.read_csv(PREPROCESSED_CSV_PATH)
     descriptions = df['item_description'].astype(str).tolist()
     bm25 = BM25Search(descriptions)
-    query = input("Enter your search query: ")
-    results = bm25.search(query, top_k=5)
+    print("\nTesting Search...")
+    test_query = "Battery 12v"
+    print(f"Query: '{test_query}'")
+    results = bm25.search(test_query, top_k=5)
     print("Top results:")
     for text, score in results:
         print(f"{score:.2f} : {text}")
