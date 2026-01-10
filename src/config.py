@@ -10,3 +10,4 @@ EMBEDDINGS_PATH = DATA_DIR / "spare_parts_embeddings.npy"
 INDEX_DIR = DATA_DIR / "index"
 FAISS_INDEX_PATH = INDEX_DIR / "spare_parts.index"
 METADATA_PATH = INDEX_DIR / "spare_parts_metadata.json"
+SIMILARITY_THRESHOLD = 0.6
