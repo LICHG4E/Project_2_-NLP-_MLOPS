@@ -1,5 +1,5 @@
 import pandas as pandas
-import os
+from src.config import RAW_CSV_PATH, PREPROCESSED_CSV_PATH
 
 def preprocess_data(csv_file_path):
 	data = pandas.read_csv(csv_file_path)
@@ -41,8 +41,7 @@ def preprocess_data(csv_file_path):
 		data['current_stock_level'] = data['current_stock_level'].astype(int)
 	return data
 
-csv_path = os.path.join('data', 'KL HKL - Spare Part Inventories.csv')
-df = preprocess_data(csv_path)
-df.to_csv(os.path.join('data', 'preprocessed_spare_parts.csv'), index=False)
+df = preprocess_data(RAW_CSV_PATH)
+df.to_csv(PREPROCESSED_CSV_PATH, index=False)
 print(df.head())
 print(df.info())

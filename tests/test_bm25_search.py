@@ -1,15 +1,13 @@
-import os
 import pandas as pd
-import pytest
-from src.bm25_search import make_bm25_model, bm25_search
+from src.bm25_search import BM25Search
+from src.config import PREPROCESSED_CSV_PATH
 
 def test_bm25_search_real_data():
-    csv_path = os.path.join('data', 'preprocessed_spare_parts.csv')
-    df = pd.read_csv(csv_path)
+    df = pd.read_csv(PREPROCESSED_CSV_PATH)
     descriptions = df['item_description'].astype(str).tolist()
-    model, texts = make_bm25_model(descriptions)
+    bm25 = BM25Search(descriptions)
     query = 'motors micromotors carbon brushes'
-    results = bm25_search(model, texts, query, top_k=3)
+    results = bm25.search(query, top_k=3)
     assert isinstance(results, list)
     assert len(results) > 0
     found = any(any(word in r[0].lower() for word in query.split()) for r in results)
