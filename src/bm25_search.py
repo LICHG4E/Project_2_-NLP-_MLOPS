@@ -1,5 +1,9 @@
 from rank_bm25 import BM25Okapi
-from src.config import PREPROCESSED_CSV_PATH
+
+try:
+    from src.config import PREPROCESSED_CSV_PATH
+except ImportError:
+    from config import PREPROCESSED_CSV_PATH
 
 class BM25Search:
     def __init__(self, text_list):
@@ -23,3 +27,14 @@ class BM25Search:
             if scores[i] > 0:
                 results.append((self.text_list[i], scores[i]))
         return results
+
+if __name__ == "__main__":
+    import pandas as pd
+    df = pd.read_csv(PREPROCESSED_CSV_PATH)
+    descriptions = df['item_description'].astype(str).tolist()
+    bm25 = BM25Search(descriptions)
+    query = input("Enter your search query: ")
+    results = bm25.search(query, top_k=5)
+    print("Top results:")
+    for text, score in results:
+        print(f"{score:.2f} : {text}")
