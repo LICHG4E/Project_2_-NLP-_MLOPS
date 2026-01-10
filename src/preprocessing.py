@@ -43,5 +43,6 @@ def preprocess_data(csv_file_path):
 
 csv_path = os.path.join('data', 'KL HKL - Spare Part Inventories.csv')
 df = preprocess_data(csv_path)
+df.to_csv(os.path.join('data', 'preprocessed_spare_parts.csv'), index=False)
 print(df.head())
 print(df.info())
