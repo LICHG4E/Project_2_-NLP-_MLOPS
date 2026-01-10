@@ -9,3 +9,5 @@ seaborn
 tqdm
 pytest
 rank_bm25
+faiss-cpu
+protobuf
