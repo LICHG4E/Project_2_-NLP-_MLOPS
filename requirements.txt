@@ -11,3 +11,13 @@ pytest
 rank_bm25
 faiss-cpu
 protobuf
+
+uvicorn[standard]==0.27.0
+
+pandas==2.1.4
+
+pydantic==2.5.3
+
+python-multipart==0.0.6
+
+pytest-asyncio==0.21.1
