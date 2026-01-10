@@ -1,4 +1,6 @@
 import pandas as pd
+import unicodedata
+import re
 try:
     from src.config import PREPROCESSED_CSV_PATH, RAW_CSV_PATH
 except ImportError:
@@ -21,9 +23,13 @@ def preprocess_data(csv_file_path):
 	object_columns = data.select_dtypes(include='object').columns
 
 	for column in object_columns:
-		data[column] = data[column].str.strip()
-		data[column] = data[column].str.lower()
 		data[column] = data[column].fillna('na')
+		data[column] = data[column].apply(lambda x: unicodedata.normalize('NFKD', str(x)))
+		data[column] = data[column].apply(lambda x: x.encode('ascii', 'ignore').decode('ascii'))
+		data[column] = data[column].str.lower()
+		data[column] = data[column].str.strip()
+		data[column] = data[column].apply(lambda x: re.sub(r'[^a-z0-9\- ]', '', str(x)))
+		data[column] = data[column].apply(lambda x: re.sub(r'\s+', ' ', str(x)))
 
 	for column in data.columns:
 		if 'price' in column:
